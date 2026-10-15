@@ -22,6 +22,11 @@ hoistway, and to pay for the wait while it is handled?**
 Four seats, twenty-one months. The employer wrote that training was needed. No seat has
 written that the duty is its own.
 
+On October 15, 2026, the question went to every seat at once, on one thread, each holder
+named with the question and the dated silence (entry 30). One person sits on both sides of
+it: Larry J. McGann is listed as the IUEC's General Secretary-Treasurer and as NEIEP's
+Trustee Co-Chairman.
+
 ## Side by side
 
 The left column is what each report set moving. The right column is what each question
@@ -40,6 +45,7 @@ got back.
 | Records request, Building 9980, Sep 5, 2026 | Acknowledged as FOIA 26-00666-PV. | The records → none yet; the statutory response period has passed. | 35 | 21 |
 | His union record, with a preservation notice, Sep 24, 2026 | — | Confirmation of receipt → none. | 21 | 26 |
 | Retirement hardship request, Sep 23, 2026 | Denied in writing, with provisions cited. | Expedited review, and who declined it → not addressed. The appeal is set for Dec 8, 2026. | 20 | 24, 25 |
+| Every seat at once, by name, Oct 15, 2026 | — | The root question, five meetings, and each holder's dated silence, with nothing asked → day 0. | 0 | 30 |
 | The training payment, Apr 6 and Oct 15, 2026 | A phone call about the "unclaimed check." | How a member follows DOE O 221.1B and the union contract, and what protects stop-work authority → none. Escalation and five questions to the Board of Trustees → day 0. | 192 / 0 | 27–29 |
 
 ## What would close each
@@ -58,8 +64,11 @@ A written answer from the seat that holds it, entered the day it arrives:
   procedure is used or bettered.
 - **The Plan's Trustees** — the Dec 8 decision, and the name of whoever declined
   expedited review.
-- **NEIEP's Board of Trustees** — whether its curriculum trains for this hazard, and the
-  disposition of the refused payment, or the name of the seat that holds them.
+- **NEIEP's Board of Trustees** (John Faure, Chairman; Larry J. McGann, Co-Chairman) —
+  whether its curriculum trains for this hazard, and the disposition of the refused payment,
+  or the name of the seat that holds them.
+- **The IUEC's Director of Safety** (Eric W. McClaskey) — whether the union holds a
+  procedure or training for rodent contamination in hoistways.
 
 Any substantive written answer to any of these breaks the finding above, and will be
 entered the day it arrives.
@@ -76,6 +85,11 @@ entered the day it arrives.
 - **NEIEP, Oct 15, 2026.** The record he sent at midday said five questions were going to
   the Board of Trustees, but they weren't in it, and two of its rows were out of date. He
   sent the questions and the corrections that afternoon (entry 29).
+
+- **NNSA, Sep 5, 2026.** DOE's current list gives the address his concern went to as the
+  Savannah River Field Office's, not Sandia's. If so, that silence is his own misaddress
+  (RECORD open item 16).
+- **The IUEC's Director of Safety.** Never written to until Oct 15, 2026.
 
 ## Where the depth is
 

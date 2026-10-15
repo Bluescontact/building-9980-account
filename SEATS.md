@@ -15,11 +15,13 @@ date (applied as a register rule Sep 25, 2026).*
 
 | Seat | Person / address | Source | Reached |
 |---|---|---|---|
-| NNSA SFO ECP contact | Arrabella Sanchez | DOE ECP Contact List, Jul 2026 | omnibus, Aug 29, 2026 |
+| NNSA SFO ECP contact | Arrabella Sanchez | DOE ECP Contact List, Jul 2026 | omnibus, Aug 29, 2026; group message Cc, Oct 15, 2026 |
+| NNSA Sandia Field Office ECP (mailbox) | SFOEmployeeConcernsProgram@nnsa.doe.gov (the Sept 2026 list names no person) | DOE ECP Contact List, Sept 2026, checked Oct 15, 2026 | **first reached Oct 15, 2026** (RECORD entry 30). The same list gives ecp@nnsa.doe.gov, used Aug 29 and Sep 5, as the Savannah River Field Office ECP — RECORD open item 16 |
 | NTESS ECP | Ethicsteam@sandia.gov | same list | notice (22:01Z; PDF attachment inferred from size, unverified) and omnibus |
-| Director, DOE ECP | Yissel Castanon | same list | omnibus (HQ cc) |
+| Director, DOE ECP | Yissel Castanon, yissel.castanon@hq.doe.gov | DOE ECP Contact List, Nov 2024 (the latest list printing her name; current holder not confirmed, Oct 15, 2026) | omnibus (HQ cc); named Cc, Oct 15, 2026 |
 | DOE OIG Hotline | coordinators RF / MSD; complaint 25-0737-C | Gmail | omnibus; Aug 31 call offer; **Sep 1, 2026: closed 25-0737-C in writing** — date, basis, and referral undisclosed |
 | Performing the duties of the IG | Sarah Nelson | DOE-OIG-26-32, Apr 2026 | via Hotline only |
+| Board of Trustees, NEIEP (the joint training trust) | John Faure, Trustee Chairman 2026; Larry J. McGann, Trustee Co-Chairman 2026; eight further trustees listed | neiep.org/about, checked Oct 15, 2026 (no trustee address published) | through NEIEP's Payroll Administrator: the refusal and the escalation request, Oct 15, 2026 (entry 28); the five questions, Oct 15 (entry 29); the group message, Oct 15 (entry 30) |
 | Board of Trustees, EC Annuity & 401(k) Retirement Plan | via Benefits Office, annuity@neibenefits.org (added Sep 25, 2026) | the Plan's own appeal procedure notice; the Sep 25 letter | appeal filed Sep 24, 2026 on the office's named channel; queued in writing for the Trustees' **December 8, 2026** meeting — the one holder seat in this register with a date certain to decide |
 
 ## Oversight (responsible for whether the holder architecture functions)
@@ -34,6 +36,8 @@ date (applied as a register rule Sep 25, 2026).*
 | Acting Director, EHSS | Stephanie K. Martin | EHSS chart, Apr 2026 | **not reached** |
 | General President, IUEC | James Chapman III — appointed at the 33rd General Convention, Aug 2026 (iuec.org leadership page, checked Sep 3, 2026); Frank J. Christensen held the seat for the earlier rows, through the Dec 30, 2025 referral (RECORD open item 8, closed Sep 3, 2026) | iuec.org | via referral (Dec 30, 2025) and omnibus (the office's staff address at the International); Sep 2, 2026 complaint on the BR seat's conduct; Sep 3, 2026 supplement — silence as of Sep 3, 2026; cc on the Sep 24, 2026 records request — silence |
 | Regional Director, IUEC | Newton J. Blanchard IV (named from the giver's own Sep 24, 2026 letter to his published address, nblanchard@iuec.org) | Gmail Sent, Sep 24, 2026 | records request + preservation notice Sep 24, 2026 — no confirmation of receipt; silence as of Sep 25, 2026 |
+| General Secretary-Treasurer, IUEC | Larry J. McGann, iuechdq@iuec.org — the same name iuec.org lists as GST and neiep.org lists as NEIEP Trustee Co-Chairman (both checked Oct 15, 2026) | iuec.org leadership page | the records request at iuechdq@iuec.org, Sep 25, 2026; the group message, Oct 15, 2026 |
+| Assistant General President and Director of Safety, IUEC | Eric W. McClaskey, emcclaskey@iuec.org | iuec.org leadership page, checked Oct 15, 2026 | **first reached Oct 15, 2026** (entry 30) — the seat nearest the hazard question, never written to before; the giver's own gap |
 | IUEC headquarters | iuechdq@iuec.org | Gmail Sent, Sep 25, 2026 | the records request forwarded Sep 25, 2026, "left unanswered at the regional level" — silence |
 
 ## Evidentiary (received or acted on the events; named from the giver's own exhibits)

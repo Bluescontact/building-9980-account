@@ -22,6 +22,12 @@ heading that says where it came from. Newest change first.*
 - **NEIEP entry 29, the same afternoon.** The five questions went to NEIEP at 20:17 UTC,
   closing open item 15. Their link to QUESTIONS.md was dead until this restatement was
   pushed.
+- **The group message, entry 30, the same evening.** Sent 21:03 UTC to every seat at once,
+  each holder named. Its link went out as a Google redirect (the visible address is right).
+  SEATS gains NEIEP's Board, the GST's two roles, the IUEC Director of Safety, and the
+  Sandia Field Office ECP mailbox. RECORD gains the routing finding (open item 16) and a
+  caveat on entry 20. QUESTIONS gains the group row, the named closers, and two of the
+  giver's own silences.
 - **Time in state recomputed** as of Oct 15, 2026. The Sep 25 table it replaces is kept
   below.
 - **The front page.** [QUESTIONS.md](QUESTIONS.md) added: every open question, the seat

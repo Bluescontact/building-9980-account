@@ -90,6 +90,8 @@ map" and "the sibling ledger" are the author's private working documents.*
 | Oct 15, 2026 | A phone call from NEIEP about the "unclaimed check" | reported (named in the giver's same-day reply) |
 | Oct 15, 2026, 18:06 UTC | Reply on the same thread: "I received a phone call from NEIEP about the unclaimed check. I refused it. I have the right to leave a balance open on your account. My own accounting is that i never recieved adequate training for a common workplace hazard. Please escalate this matter to the board of trustees." The body carries "The Record of Silence — Building 9980, as of October 15, 2026." Two limits of what was sent, entered as sent: its last NEIEP line says five questions are put to the Board of Trustees, but the five questions were not in the message (they are staged, open item 15); and two of its rows came from a pre-Sep 28 ledger — it dates the binder May 14, 2025 (it was handed over Jun 2, entry 4) and calls the Jun 2 withdrawal a 500-day silence (the Local replied Jun 3, 2025, entry 6) | Gmail Sent — **IN HAND** (id 1a140be8f84999c5) |
 | Oct 15, 2026, 20:17 UTC | On the same thread, the five questions for the Board of Trustees: whether any NEIEP course teaches the recognition, assessment, and cleanup of rodent contamination in hoistways; under the Standard Agreement, whose duty that training is (the employer's, Art. XXVII Par. 4, or the joint program's); what a CE completion payment certifies; whether a refused payment can be voided, reissued, applied to a balance, written off, or escheated without the Trustees; and whether the Trustees will answer in writing, or name the body that will. The note corrects the two stale rows of the 18:06 message and asks that the payment be recorded as refused, not unclaimed, and not applied to the apprenticeship balance. Its link to QUESTIONS.md was not yet live when sent: the restatement had been committed but not pushed | Gmail Sent — **IN HAND** (id 1a14136eeb85b06a) |
+| Oct 15, 2026, 21:03 UTC | One group message, "Building 9980 — one question, the places it meets, and the dates it has waited": the root question; five meetings, each with the seats' own words side by side, the giver's work set between them, one thing to try, and where he'd be wrong; every seat named with its holder (from each organization's own page or correspondence, checked Oct 15, 2026), its question, and its dated silence; and the giver's own silences. To (9): the Sandia Field Office ECP (SFOEmployeeConcernsProgram@nnsa.doe.gov, first reached this day), NTESS ECP, the DOE OIG Hotline, Kone's Operations Manager, the IUEC General President's office, the IUEC General Secretary-Treasurer (iuechdq@iuec.org), the IUEC Assistant General President and Director of Safety (first reached this day), NNSA FOIA, NEIEP. Cc (8): the SFO ECP contact, ecp@nnsa.doe.gov, the DOE ECP Director, three at Kone, the IUEC Regional Director, EIWPF. Bcc: the Business Agents of 74 Locals. Local 131's address was not used (the Sep 2, 2026 commitment). No ask is made. The link to QUESTIONS.md shows the true address as text, but its href was stored as a Google redirect by the draft tool, entered as sent | Gmail Sent — **IN HAND** (id 1a141610ebbc2f14) |
+| Oct 15, 2026 | *Routing finding, entered from DOE's own list.* The DOE ECP Contact List of September 2026 (energy.gov) gives the Sandia Field Office ECP as SFOEmployeeConcernsProgram@nnsa.doe.gov, gives ecp@nnsa.doe.gov as the **Savannah River** Field Office ECP (Aiken, SC), and marks EmployeeConcernsProgram@hq.doe.gov "For DOE HQ Employees Only." The Aug 29 omnibus and the Sep 5 concern for determination (entry 20) went to ecp@nnsa.doe.gov and the HQ address; the Aug 29 omnibus also copied the SFO contact by name, the Sep 5 concern did not. Whether the July 2026 list read the same is not established (it is no longer posted). Open item 16 | DOE ECP Contact List, Sept 2026 — **public, checked Oct 15, 2026** |
 
 ## 2. Gift ledger — entries and states
 
@@ -118,7 +120,7 @@ the seat whose it is.
 | 17 | Sep 2, 2026 | Complaint regarding the conduct of the BR seat: five items, questions (a)–(d); no personal relief; every wage/delay claim already waived May 21, 2025 | IUEC General President's office (copy to the Local's address) | — | **DELIVERED** — silence since Sep 2, 2026 |
 | 18 | Sep 3, 2026 | Notice to the members: the giver's own Art. XVIII §2 admission; Statement of facts; request that charges be brought against both the BR and the giver | Members of Local 131 (the Local's own Dec 5, 2024 distribution); the Local's address (breach of the Sep 2 commitment, stated) | Three replies the same morning from the BR — two from the Local's address, one from a personal address on the Local's thread; no member has replied | **RESPONDED** (by the accused seat; the members silent since Sep 3, 2026) |
 | 19 | Sep 3, 2026 | Supplement: the three communications verbatim, set beside Art. XIII §4 and Art. XVIII §1(12) and §2; two requests (entry with Charge 5 and a §2 preferral for GEB hearing under §9; channel restriction to §4 notices from an officer other than the accused) | IUEC General President's office | — | **DELIVERED** — silence since Sep 3, 2026 |
-| 20 | Sep 5, 2026 | Employee concern for determination; it refers to an attached PDF but has no attachment, links the published account, and retains a staging note (~~with the Version 1 disclosure PDF~~ *corrected Sep 28, 2026*) | NNSA ECP (cc DOE HQ ECP) | — | **DELIVERED** — silence since Sep 5, 2026 |
+| 20 | Sep 5, 2026 | Employee concern for determination; it refers to an attached PDF but has no attachment, links the published account, and retains a staging note (~~with the Version 1 disclosure PDF~~ *corrected Sep 28, 2026*) | NNSA ECP (cc DOE HQ ECP) | — | **DELIVERED** — silence since Sep 5, 2026. *Caveat added Oct 15, 2026: per DOE's September 2026 list, ecp@nnsa.doe.gov is the Savannah River Field Office's address, not Sandia's, and the HQ address is for HQ employees; this entry may be a misaddress like entry 7, the giver's own. Open item 16* |
 | 21 | Sep 5, 2026 | FOIA request: NNSA Sandia Field Office records, Building 9980, 2025 | NNSA FOIA Officer | Sep 10, 2026: acknowledged in writing, case number FOIA 26-00666-PV | **RESPONDED** — acknowledgement with a number; the records response itself pending (an earlier "FOIA not yet filed" note elsewhere in this file was closed by this row and has since been superseded out; this clause preserves that it existed) |
 | 22 | Sep 5, 2026 | The BA letter: the hazard with a draft decon procedure, and the BR's conduct for each seat's judgment under Art. XVIII §2 | Business Agents of the other Locals (74 published addresses; Local 3 re-sent to its current address same day) | One address-change auto-notice (Local 3); no substantive reply | **DELIVERED** — the seats' silence dated from Sep 5, 2026 |
 | 23 | Sep 10, 2026 | The four-document packet ("Charges on Kevin Mears"): two unsigned §3 charge forms — one naming the giver, one naming the Business Representative with the evidence inside — the protections page, and the boundary document; signing, filing, or declining left entirely with the membership | Members of Local 131 (the Dec 2024 distribution, 84 Cc); Office of the General President (the office's staff address at the International) | — | **DELIVERED** — the morning of the Local's Sep 10 meeting; silence dated from Sep 10, 2026 |
@@ -128,11 +130,12 @@ the seat whose it is.
 | 27 | Apr 6, 2026 | The Mechanic CE payment refused, and two questions: how a member follows DOE O 221.1B on a federal jobsite and the union contract; what in the contract protects a member who uses stop-work authority | NEIEP — the Payroll Administrator | No written reply. Oct 15, 2026: a phone call about the "unclaimed check" (reported) — about the payment, not the questions | **DELIVERED** — the questions unanswered; silence dated from Apr 6, 2026 |
 | 28 | Oct 15, 2026 | The refusal restated on the ground of training never received for a common workplace hazard; a request that the matter be escalated to the Board of Trustees; the Record of Silence in the body | NEIEP — the Payroll Administrator, for the Board of Trustees | — | **DELIVERED** — silence dated from Oct 15, 2026 |
 | 29 | Oct 15, 2026 | Five questions for the Board of Trustees, with the two stale rows of entry 28 corrected | NEIEP — the Payroll Administrator, for the Board of Trustees | — | **DELIVERED** — silence dated from Oct 15, 2026 |
+| 30 | Oct 15, 2026 | The group message: the root question, five meetings, every seat named with its question and dated silence, the giver's own silences; no ask | Seventeen seats on one thread (To 9, Cc 8) and the Business Agents of 74 Locals (Bcc) | — | **DELIVERED** — silence dated from Oct 15, 2026 |
 
-**Balance.** Twenty-nine entries. Ten responded in writing (entries 1, 3, 6, 11, 13, 14,
-15, 18, 21, 25), one received by act (9), one referred (10), fourteen delivered into
-silence (2, 4, 5, 12, 16, 17, 19, 20, 22, 23, 26, 27, 28, 29), one misaddressed (7) — and
-**two disposed** (8, 24). *Recounted Oct 15, 2026 on entering 27–29 — was: ~~"Twenty-six
+**Balance.** Thirty entries. Ten responded in writing (entries 1, 3, 6, 11, 13, 14,
+15, 18, 21, 25), one received by act (9), one referred (10), fifteen delivered into
+silence (2, 4, 5, 12, 16, 17, 19, 20, 22, 23, 26, 27, 28, 29, 30), one misaddressed (7) — and
+**two disposed** (8, 24). *Recounted Oct 15, 2026 on entering 27–30 — was: ~~"Twenty-six
 entries … eleven delivered into silence (2, 4, 5, 12, 16, 17, 19, 20, 22, 23, 26)"~~.* *Recounted Sep 28, 2026 — was: ~~"Nine responded in writing, one received by act,
 one referred, twelve delivered into silence, one misaddressed."~~ One entry moved: entry
 6, to RESPONDED, on the Local's written reply of Jun 3, 2025 ("cannot find your withdraw
@@ -189,12 +192,13 @@ table, with its Sep 28 corrections, is kept in [CHANGES.md](CHANGES.md).*
 | 27 | DELIVERED — silence | Apr 6, 2026 | 192 |
 | 28 | DELIVERED — silence | Oct 15, 2026 | 0 |
 | 29 | DELIVERED — silence | Oct 15, 2026 | 0 |
+| 30 | DELIVERED — silence | Oct 15, 2026 | 0 |
 
-The fourteen silences, by age band: **three over a year** (630, 512, 500 days — the
+The fifteen silences, by age band: **three over a year** (630, 512, 500 days — the
 Jan 23, 2025 written refusal, with the employer; the May 21 license, with the employer's
 management and the Local jointly; the Jun 2 binder, with the Local), two at 91–365 (192
-days — NEIEP's payroll office, on the Apr 6 questions; 149 days — outside counsel), nine
-at 0–90. The record does not just count its silences; it ages them, and the ages advance
+days — NEIEP's payroll office, on the Apr 6 questions; 149 days — outside counsel), ten
+at 0–90. *Entry 20's silence may be a misaddress (open item 16).* The record does not just count its silences; it ages them, and the ages advance
 on their own.
 
 **The receipt line.** The balance above publishes as a receipt, not a handle, under the
@@ -228,7 +232,7 @@ NNSA Sandia Field Office Manager · DOE Enterprise Assessments (Dupuy; Olah) · 
 | Business Agents, other Locals | Sep 5, 2026 | One address-change auto-notice (Local 3) | — | Each seat's Art. XVIII §2 judgment requested; pending |
 | IUEC Regional Director; IUEC headquarters | Sep 24–25, 2026 | Silence as of Sep 25, 2026 — no confirmation of receipt | — | The complete union record requested; preservation notice served |
 | EC Annuity & 401(k) Plan (Empower; NEI Benefits Office; Trustees) | Sep 23–25, 2026 | Rejection in writing ("No funds available"); the appeal procedures; "received and forwarded"; then a signed, provision-citing denial letter (Sep 25) setting the Trustee date — December 8, 2026 — and passing over the expedited-review request in silence | Plan No. 770430-01; Work Item ID 36804743 | A different question than the rest of this table — not the reports' accounting but the floor: whether the Plan that holds the giver's deferred wages opens before age 55 for a member the trade is finished with |
-| NEIEP (Payroll; for the Board of Trustees) | Apr 6 – Oct 15, 2026 | Apr 6 questions: no written reply. Oct 15: a phone call about the "unclaimed check" (reported); the refusal restated and escalation to the Board of Trustees requested in writing the same day | — | The training question put to the program that trains the trade: whether rodent contamination in hoistways was ever in the curriculum, and whether a refused completion payment can be closed without the Trustees |
+| NEIEP (Payroll; for the Board of Trustees — John Faure, Chairman; Larry J. McGann, Co-Chairman, per neiep.org, Oct 15, 2026) | Apr 6 – Oct 15, 2026 | Apr 6 questions: no written reply. Oct 15: a phone call about the "unclaimed check" (reported); the refusal restated and escalation to the Board of Trustees requested in writing the same day | — | The training question put to the program that trains the trade: whether rodent contamination in hoistways was ever in the curriculum, and whether a refused completion payment can be closed without the Trustees |
 
 Fifteen venues, January 2025 – October 2026 (the fourteenth holds the floor question,
 not the reports' accounting — entered because it is a seat, it answered in writing, and
@@ -382,6 +386,13 @@ without anyone recorded as deciding it should.
     will. The same message carried two stale rows (the binder dated May 14, and the
     withdrawal counted as silence); this record holds the corrected forms (entries 4
     and 6). Closes when the questions are sent, or the giver rules they will not be.
+16. **Opened Oct 15, 2026 — the NNSA address.** DOE's September 2026 ECP list places
+    ecp@nnsa.doe.gov at the Savannah River Field Office and gives the Sandia Field Office
+    ECP as SFOEmployeeConcernsProgram@nnsa.doe.gov, first written to on Oct 15, 2026
+    (entry 30). Settle which office the Aug 29 and Sep 5 messages reached: the July 2026
+    list, if a copy can be found, or a question to the SFO address. If the Sep 5 concern
+    went to Savannah River, entry 20 is restated as a misaddress, the giver's own, and the
+    concern is resent to the SFO address.
 
 ## 6. Cost account (kept apart — developed in [COST.md](COST.md))
 
