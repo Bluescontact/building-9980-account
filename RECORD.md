@@ -1,8 +1,10 @@
 # The Verified Record
 
 *Collapsed from the author's private working ledger as it stood on Aug 29, 2026; corrected
-Sep 28, 2026 (Version 3.1 — see the README's corrections list; each correction is marked
-where it applies). Every row cites its source class.
+Sep 28, 2026 (Version 3.1 — see the corrections list, now kept in [CHANGES.md](CHANGES.md);
+each correction is marked where it applies). NEIEP entries 27–28 and the time-in-state
+recount entered Oct 15, 2026. The open questions are set side by side on the front page,
+[QUESTIONS.md](QUESTIONS.md). Every row cites its source class.
 **IN HAND** = primary exhibit held. "Reported" = the giver's own narrative only, entered
 at that discount. Silence is not a state; it is the dated absence of movement.*
 
@@ -81,6 +83,12 @@ map" and "the sibling ledger" are the author's private working documents.*
 | Sep 25, 2026, 16:47 UTC | The Benefits Office: "Please reference the attached letter." Attachment: "Mears Acknowledgement.pdf" — read into this record the same day (superseding this row's first form, which held it unread): a letter dated Sep 25, 2026, signed Alicia Naccarella, Accounting Manager, citing the Plan Document as amended through Jan 1, 2025 — §6.3(b)(3)(C) (New Annuity distribution only at 55+ with NEI pension or Social Security), §2.14 (Disability = an SSA determination), §7.3(b) and §7.1 (a participant "may not withdraw any portion" of the New Annuity Account as a hardship source) — concluding "you are not yet eligible" for a distribution and "not eligible for a Hardship Withdrawal," and stating: "Your appeal will be presented to the Trustees at their next meeting on **December 8, 2026**. Shortly after the meeting, you will be notified by mail." **The expedited-review request of 15:41/16:15 UTC is not addressed anywhere in the letter**, nor is the request for the name of the seat that declined it — both stand as dated absences | Gmail — **IN HAND** (id 1a0d977085f8d73e); the letter quoted whole at annuity/THREAD.md §8a, SHA-256 of the unredacted original recorded there, and a redacted copy published at annuity/exhibits/Mears_Acknowledgement_2026-09-25.redacted.pdf on the giver's mark (address and identifier removed from text and image; metadata scrubbed; nothing else altered) |
 | Sep 25, 2026, 17:46 UTC | Reply on the appeal thread carrying one photograph (1000017953.jpg) and no new text | Gmail Sent — **IN HAND** (id 1a0d9ad0fcfe5fa6); the photograph published at annuity/exhibits/1000017953.jpg from the giver's own copy, supplied Sep 25 |
 | Sep 25, 2026, 20:24 UTC | The records request forwarded to IUEC headquarters (iuechdq@iuec.org): "left unanswered at the regional level. I've received no confirmation of receipt." | Gmail Sent — **IN HAND** (id 1a0da3db967bd28d) |
+| Dec 14–15, 2023 | *Entered Oct 15, 2026 — NEIEP, the training account.* Kevin asks NEIEP support whether an elevator maintenance course he completed counts toward the mechanic continuing-education requirement; the Registrar replies the next morning: "that CE course you took will not satisfy the requirements" | Gmail — **IN HAND** (thread 18c6a7a695c89bc7) |
+| Sep 2, 2025 | NEIEP's Payroll Administrator: "Can you confirm you home address? The post office returned a payment to us." (subject: "Payment for Mechanic CE course"). No reply was sent; the giver's own silence, entered as his | Gmail — **IN HAND** (id 1990c11251f8a192); the unsent draft reply is reported only |
+| Apr 6, 2026, 18:12 UTC | NEIEP's Payroll Administrator: "We processed the payment for the Mechanic CE course you completed. However, the post office has returned it to us. Can you confirm your mailing address?" | Gmail — **IN HAND** (id 19d63fef8b880c18) |
+| Apr 6, 2026, 18:38 / 18:46 UTC | Two replies refusing the payment. The first: "I wont be cashing any checks from the industry," with an offer to apply it to his apprenticeship balance or let it stand unpaid. The second: "Until the question is answered... I cant cash that check," asking how a member follows DOE O 221.1B on a federal jobsite and the union contract (NEBA Art. XXVIII), and "What protections in the union contract exist for members who properly utililize stop work authority?" | Gmail Sent — **IN HAND** (ids 19d6416a5aa157ce, 19d641dcd1271cf0) |
+| Oct 15, 2026 | A phone call from NEIEP about the "unclaimed check" | reported (named in the giver's same-day reply) |
+| Oct 15, 2026, 18:06 UTC | Reply on the same thread: "I received a phone call from NEIEP about the unclaimed check. I refused it. I have the right to leave a balance open on your account. My own accounting is that i never recieved adequate training for a common workplace hazard. Please escalate this matter to the board of trustees." The body carries "The Record of Silence — Building 9980, as of October 15, 2026." Two limits of what was sent, entered as sent: its last NEIEP line says five questions are put to the Board of Trustees, but the five questions were not in the message (they are staged, open item 15); and two of its rows came from a pre-Sep 28 ledger — it dates the binder May 14, 2025 (it was handed over Jun 2, entry 4) and calls the Jun 2 withdrawal a 500-day silence (the Local replied Jun 3, 2025, entry 6) | Gmail Sent — **IN HAND** (id 1a140be8f84999c5) |
 
 ## 2. Gift ledger — entries and states
 
@@ -116,11 +124,14 @@ the seat whose it is.
 | 24 | Sep 23, 2026 | Hardship withdrawal request — the only door the Plan's own forms offer a separated participant under 55 | EC Annuity and 401(k) Plan (recordkeeper Empower), Plan No. 770430-01 | Sep 24, in writing: "No funds available for the requested distribution" (Work Item ID 36804743), no provisions cited; then Sep 25, the Accounting Manager's signed letter citing §7.1 and §7.3(b) of the Plan Document: not eligible, the New Annuity Account excluded as a hardship source | **DISPOSED — against the request**, Sep 25, 2026: refused with reasons and provisions by a seat that names itself. The method counts a decision against the giver as a closure; the underlying claim continues as entry 25 |
 | 25 | Sep 24, 2026 | Appeal to the Trustees on the Benefits Office's named channel: reverse the denial, or amend the New-Annuity lock for participants separated from the industry; disclose any prior pre-retirement New-Annuity exception; hear in December and sooner by designated committee (expedited review); documents requested; ERISA §502(a) reserved | Board of Trustees, EC Annuity and 401(k) Retirement Plan, via the Benefits Office | Sep 25, in writing: "received and forwarded to the manager for submission at the next Trustee meeting which is in December"; then the Accounting Manager's letter: presentation to the Trustees **December 8, 2026**, decision by mail after. The letter does not address the expedited-review request or name the seat that declined it | **RESPONDED** — received and queued for December 8; the expedited-review ask and asks 2–3 (amendment; prior exceptions) unanswered, dated from Sep 25, 2026 |
 | 26 | Sep 24, 2026 | Request for the giver's complete union record, with a preservation notice citing both agency numbers; forwarded Sep 25 to IUEC headquarters after no confirmation of receipt | IUEC Regional Director (cc Office of the General President); IUEC headquarters | — | **DELIVERED** — no confirmation of receipt from any seat; silence dated from Sep 24, 2026 |
+| 27 | Apr 6, 2026 | The Mechanic CE payment refused, and two questions: how a member follows DOE O 221.1B on a federal jobsite and the union contract; what in the contract protects a member who uses stop-work authority | NEIEP — the Payroll Administrator | No written reply. Oct 15, 2026: a phone call about the "unclaimed check" (reported) — about the payment, not the questions | **DELIVERED** — the questions unanswered; silence dated from Apr 6, 2026 |
+| 28 | Oct 15, 2026 | The refusal restated on the ground of training never received for a common workplace hazard; a request that the matter be escalated to the Board of Trustees; the Record of Silence in the body | NEIEP — the Payroll Administrator, for the Board of Trustees | — | **DELIVERED** — silence dated from Oct 15, 2026 |
 
-**Balance.** Twenty-six entries. Ten responded in writing (entries 1, 3, 6, 11, 13, 14,
-15, 18, 21, 25), one received by act (9), one referred (10), eleven delivered into silence
-(2, 4, 5, 12, 16, 17, 19, 20, 22, 23, 26), one misaddressed (7) — and **two disposed** (8,
-24). *Recounted Sep 28, 2026 — was: ~~"Nine responded in writing, one received by act,
+**Balance.** Twenty-eight entries. Ten responded in writing (entries 1, 3, 6, 11, 13, 14,
+15, 18, 21, 25), one received by act (9), one referred (10), thirteen delivered into
+silence (2, 4, 5, 12, 16, 17, 19, 20, 22, 23, 26, 27, 28), one misaddressed (7) — and
+**two disposed** (8, 24). *Recounted Oct 15, 2026 on entering 27–28 — was: ~~"Twenty-six
+entries … eleven delivered into silence (2, 4, 5, 12, 16, 17, 19, 20, 22, 23, 26)"~~.* *Recounted Sep 28, 2026 — was: ~~"Nine responded in writing, one received by act,
 one referred, twelve delivered into silence, one misaddressed."~~ One entry moved: entry
 6, to RESPONDED, on the Local's written reply of Jun 3, 2025 ("cannot find your withdraw
 letter"), which this record had not held.*
@@ -144,44 +155,44 @@ and what the entries *asked* was never answered. Acted on; never accounted for. 
 state in this table is an instance of that pair.
 
 **Time in state** (days each open entry has sat in its current state, computed by script
-from the table's own dates, as of September 25, 2026 — the measurement that converts
-"the process is slow" from testimony into record):
+from the table's own dates, as of October 15, 2026 — the measurement that converts
+"the process is slow" from testimony into record). *Recomputed Oct 15, 2026; the Sep 25
+table, with its Sep 28 corrections, is kept in [CHANGES.md](CHANGES.md).*
 
 | Entry | State | In this state since | Days |
 |---|---|---|---|
-| 1 | RESPONDED — open | Jan 22, 2025 | 611 |
-| 2 | DELIVERED — silence | Jan 23, 2025 | 610 |
-| 3 | RESPONDED — open | Feb 28, 2025 | 574 |
-| 4 | DELIVERED — silence | Jun 2, 2025 | 480 (*corrected Sep 28, 2026 — was May 14, 2025, 499*) |
-| 5 | DELIVERED — silence | May 21, 2025 | 492 |
-| 6 | RESPONDED — open | Jun 3, 2025 | 479 (*corrected Sep 28, 2026 — was DELIVERED — silence, Jun 2, 2025, 480*) |
-| 9 | RECEIVED — open | Nov 4, 2025 | 325 |
-| 10 | REFERRED — open | Dec 30, 2025 | 269 |
-| 11 | RESPONDED — open | Jan 16, 2026 | 252 |
-| 12 | DELIVERED — silence | May 19, 2026 | 129 |
-| 13 | RESPONDED — open | Aug 31, 2026 | 25 |
-| 14 | RESPONDED — questions open | Sep 1, 2026 | 24 |
-| 15 | RESPONDED — open | Sep 2, 2026 | 23 |
-| 16 | DELIVERED — silence | Sep 2, 2026 | 23 |
-| 17 | DELIVERED — silence | Sep 2, 2026 | 23 |
-| 18 | RESPONDED — members silent | Sep 3, 2026 | 22 |
-| 19 | DELIVERED — silence | Sep 3, 2026 | 22 |
-| 20 | DELIVERED — silence | Sep 5, 2026 | 20 |
-| 21 | RESPONDED — records pending | Sep 10, 2026 | 15 |
-| 22 | DELIVERED — silence | Sep 5, 2026 | 20 |
-| 23 | DELIVERED — silence | Sep 10, 2026 | 15 |
-| 25 | RESPONDED — queued for Dec 8 | Sep 25, 2026 | 0 |
-| 26 | DELIVERED — silence | Sep 24, 2026 | 1 |
+| 1 | RESPONDED — open | Jan 22, 2025 | 631 |
+| 2 | DELIVERED — silence | Jan 23, 2025 | 630 |
+| 3 | RESPONDED — open | Feb 28, 2025 | 594 |
+| 4 | DELIVERED — silence | Jun 2, 2025 | 500 |
+| 5 | DELIVERED — silence | May 21, 2025 | 512 |
+| 6 | RESPONDED — open | Jun 3, 2025 | 499 |
+| 9 | RECEIVED — open | Nov 4, 2025 | 345 |
+| 10 | REFERRED — open | Dec 30, 2025 | 289 |
+| 11 | RESPONDED — open | Jan 16, 2026 | 272 |
+| 12 | DELIVERED — silence | May 19, 2026 | 149 |
+| 13 | RESPONDED — open | Aug 31, 2026 | 45 |
+| 14 | RESPONDED — questions open | Sep 1, 2026 | 44 |
+| 15 | RESPONDED — open | Sep 2, 2026 | 43 |
+| 16 | DELIVERED — silence | Sep 2, 2026 | 43 |
+| 17 | DELIVERED — silence | Sep 2, 2026 | 43 |
+| 18 | RESPONDED — members silent | Sep 3, 2026 | 42 |
+| 19 | DELIVERED — silence | Sep 3, 2026 | 42 |
+| 20 | DELIVERED — silence | Sep 5, 2026 | 40 |
+| 21 | RESPONDED — records pending | Sep 10, 2026 | 35 |
+| 22 | DELIVERED — silence | Sep 5, 2026 | 40 |
+| 23 | DELIVERED — silence | Sep 10, 2026 | 35 |
+| 25 | RESPONDED — queued for Dec 8 | Sep 25, 2026 | 20 |
+| 26 | DELIVERED — silence | Sep 24, 2026 | 21 |
+| 27 | DELIVERED — silence | Apr 6, 2026 | 192 |
+| 28 | DELIVERED — silence | Oct 15, 2026 | 0 |
 
-The eleven silences, by age band: **three over a year** (610, 492, 480 days — the
+The thirteen silences, by age band: **three over a year** (630, 512, 500 days — the
 Jan 23, 2025 written refusal, with the employer; the May 21 license, with the employer's
-management and the Local jointly; the Jun 2 binder, with the Local), one at 91–365 (129
-days — outside counsel), seven at 0–30 days. *Corrected Sep 28, 2026 — was: ~~"The twelve
-silences, by age band: four over a year (610, 499, 492, 480 days … the May 14 packet, with
-the Local's leadership; … the Jun 2 withdrawal, with the Local)"~~. The binder is dated
-Jun 2, when it was handed over, and the withdrawal entry has the Local's Jun 3, 2025
-written reply.* The record does not just count its silences; it ages them,
-and the ages advance on their own.
+management and the Local jointly; the Jun 2 binder, with the Local), two at 91–365 (192
+days — NEIEP's payroll office, on the Apr 6 questions; 149 days — outside counsel), eight
+at 0–90. The record does not just count its silences; it ages them, and the ages advance
+on their own.
 
 **The receipt line.** The balance above publishes as a receipt, not a handle, under the
 three conditions any running count owes its reader: every entry is dated; every entry
@@ -214,10 +225,12 @@ NNSA Sandia Field Office Manager · DOE Enterprise Assessments (Dupuy; Olah) · 
 | Business Agents, other Locals | Sep 5, 2026 | One address-change auto-notice (Local 3) | — | Each seat's Art. XVIII §2 judgment requested; pending |
 | IUEC Regional Director; IUEC headquarters | Sep 24–25, 2026 | Silence as of Sep 25, 2026 — no confirmation of receipt | — | The complete union record requested; preservation notice served |
 | EC Annuity & 401(k) Plan (Empower; NEI Benefits Office; Trustees) | Sep 23–25, 2026 | Rejection in writing ("No funds available"); the appeal procedures; "received and forwarded"; then a signed, provision-citing denial letter (Sep 25) setting the Trustee date — December 8, 2026 — and passing over the expedited-review request in silence | Plan No. 770430-01; Work Item ID 36804743 | A different question than the rest of this table — not the reports' accounting but the floor: whether the Plan that holds the giver's deferred wages opens before age 55 for a member the trade is finished with |
+| NEIEP (Payroll; for the Board of Trustees) | Apr 6 – Oct 15, 2026 | Apr 6 questions: no written reply. Oct 15: a phone call about the "unclaimed check" (reported); the refusal restated and escalation to the Board of Trustees requested in writing the same day | — | The training question put to the program that trains the trade: whether rodent contamination in hoistways was ever in the curriculum, and whether a refused completion payment can be closed without the Trustees |
 
-Fourteen venues, January 2025 – September 2026 (the fourteenth holds the floor question,
+Fifteen venues, January 2025 – October 2026 (the fourteenth holds the floor question,
 not the reports' accounting — entered because it is a seat, it answered in writing, and
-the same states apply). Every venue that answered, answered with a jurisdiction or
+the same states apply; the fifteenth, NEIEP, entered Oct 15, 2026, holds the training
+question at its source). Every venue that answered, answered with a jurisdiction or
 a procedure (the NM OSHA contact returned no jurisdiction answer in writing). Through
 August 31, 2026, no venue had named a holder or closed an entry. On September 1, 2026 —
 the third day after the account was published and forwarded — the OIG closed 25-0737-C in
@@ -236,7 +249,9 @@ work by 2025* (Dupuy / Olah / Martin) · a written answer from the International
 (a)–(d) and the Sep 3 supplement's two requests (General President James Chapman III,
 seated Aug 2026; Christensen held the seat for the earlier rows — see open item 8, closed) ·
 a sentence about the template
-(Kone Management). Each is entered the day it arrives, and the account is restated — as
+(Kone Management) · *added Oct 15, 2026:* a written disposition from NEIEP's Board of
+Trustees on whether its curriculum trains for rodent contamination in hoistways, and on
+the refused payment — or the name of the seat that holds it. Each is entered the day it arrives, and the account is restated — as
 this one was on September 1, 2026. Until then the silence is entered as silence, with a
 date on it.
 
@@ -353,6 +368,17 @@ without anyone recorded as deciding it should.
 14. **Closed Sep 25, 2026, same day.** The photograph pulled from the giver's own copy
     and published at annuity/exhibits/1000017953.jpg. The record claims nothing about
     its contents; it is the message, as sent.
+15. **Opened Oct 15, 2026 — the NEIEP message as sent.** Entry 28's Record of Silence
+    says five questions are put to the Board of Trustees; the message did not carry
+    them. They are staged, not sent: does any NEIEP course teach the recognition,
+    assessment, and cleanup of rodent contamination in hoistways; under the Standard
+    Agreement, whose duty is that training — the employer's (Art. XXVII Par. 4) or the
+    joint program's; what a CE completion payment certifies; whether a refused payment
+    can be voided, reissued, applied to a balance, written off, or escheated without the
+    Trustees; and whether the Trustees will answer in writing, or name the seat that
+    will. The same message carried two stale rows (the binder dated May 14, and the
+    withdrawal counted as silence); this record holds the corrected forms (entries 4
+    and 6). Closes when the questions are sent, or the giver rules they will not be.
 
 ## 6. Cost account (kept apart — developed in [COST.md](COST.md))
 
