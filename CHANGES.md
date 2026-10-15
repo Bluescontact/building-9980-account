@@ -28,6 +28,9 @@ heading that says where it came from. Newest change first.*
   Sandia Field Office ECP mailbox. RECORD gains the routing finding (open item 16) and a
   caveat on entry 20. QUESTIONS gains the group row, the named closers, and two of the
   giver's own silences.
+- **SILENCES.md added**, generated from RECORD by `tools/build_silences.py`, which refuses
+  to run if RECORD's entries, dates, and day counts disagree with each other or with the
+  seat map. Run `python tools/build_silences.py --check` before each restatement.
 - **Time in state recomputed** as of Oct 15, 2026. The Sep 25 table it replaces is kept
   below.
 - **The front page.** [QUESTIONS.md](QUESTIONS.md) added: every open question, the seat

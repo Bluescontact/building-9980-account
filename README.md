@@ -113,6 +113,7 @@ disposition's residue. The shape of the entry is the exhibit.
 | File | What it holds |
 |---|---|
 | [QUESTIONS.md](QUESTIONS.md) | The front page: every open question beside the seat that holds it, what came back, and its age |
+| [SILENCES.md](SILENCES.md) | The ledger of silence: one row per silence, by seat and named holder, with the question, date sent, days, and what closes it; generated from RECORD by `tools/build_silences.py` |
 | [RECORD.md](RECORD.md) | The verified record: timeline, gift ledger with states, venues tested, receipt register |
 | [COST.md](COST.md) | The cost account, developed: who the correction protected, and who paid for it |
 | [REFERENCE.md](REFERENCE.md) | Public documents and contract clauses that carry weight, verified against live sources |

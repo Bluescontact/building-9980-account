@@ -93,8 +93,9 @@ entered the day it arrives.
 
 ## Where the depth is
 
-[README.md](README.md) — the finding in full · [RECORD.md](RECORD.md) — the timeline, the
-ledger, and the age of every silence · [SEATS.md](SEATS.md) — who holds what ·
+[README.md](README.md) — the finding in full · [SILENCES.md](SILENCES.md) — every silence,
+by seat and holder · [RECORD.md](RECORD.md) — the timeline, the ledger, and the age of every
+silence · [SEATS.md](SEATS.md) — who holds what ·
 [COST.md](COST.md) — who paid · [REFERENCE.md](REFERENCE.md) — the rules and contract
 clauses · [CHANGES.md](CHANGES.md) — what was corrected, and when.
 
