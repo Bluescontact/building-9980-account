@@ -89,6 +89,7 @@ map" and "the sibling ledger" are the author's private working documents.*
 | Apr 6, 2026, 18:38 / 18:46 UTC | Two replies refusing the payment. The first: "I wont be cashing any checks from the industry," with an offer to apply it to his apprenticeship balance or let it stand unpaid. The second: "Until the question is answered... I cant cash that check," asking how a member follows DOE O 221.1B on a federal jobsite and the union contract (NEBA Art. XXVIII), and "What protections in the union contract exist for members who properly utililize stop work authority?" | Gmail Sent — **IN HAND** (ids 19d6416a5aa157ce, 19d641dcd1271cf0) |
 | Oct 15, 2026 | A phone call from NEIEP about the "unclaimed check" | reported (named in the giver's same-day reply) |
 | Oct 15, 2026, 18:06 UTC | Reply on the same thread: "I received a phone call from NEIEP about the unclaimed check. I refused it. I have the right to leave a balance open on your account. My own accounting is that i never recieved adequate training for a common workplace hazard. Please escalate this matter to the board of trustees." The body carries "The Record of Silence — Building 9980, as of October 15, 2026." Two limits of what was sent, entered as sent: its last NEIEP line says five questions are put to the Board of Trustees, but the five questions were not in the message (they are staged, open item 15); and two of its rows came from a pre-Sep 28 ledger — it dates the binder May 14, 2025 (it was handed over Jun 2, entry 4) and calls the Jun 2 withdrawal a 500-day silence (the Local replied Jun 3, 2025, entry 6) | Gmail Sent — **IN HAND** (id 1a140be8f84999c5) |
+| Oct 15, 2026, 20:17 UTC | On the same thread, the five questions for the Board of Trustees: whether any NEIEP course teaches the recognition, assessment, and cleanup of rodent contamination in hoistways; under the Standard Agreement, whose duty that training is (the employer's, Art. XXVII Par. 4, or the joint program's); what a CE completion payment certifies; whether a refused payment can be voided, reissued, applied to a balance, written off, or escheated without the Trustees; and whether the Trustees will answer in writing, or name the body that will. The note corrects the two stale rows of the 18:06 message and asks that the payment be recorded as refused, not unclaimed, and not applied to the apprenticeship balance. Its link to QUESTIONS.md was not yet live when sent: the restatement had been committed but not pushed | Gmail Sent — **IN HAND** (id 1a14136eeb85b06a) |
 
 ## 2. Gift ledger — entries and states
 
@@ -126,11 +127,12 @@ the seat whose it is.
 | 26 | Sep 24, 2026 | Request for the giver's complete union record, with a preservation notice citing both agency numbers; forwarded Sep 25 to IUEC headquarters after no confirmation of receipt | IUEC Regional Director (cc Office of the General President); IUEC headquarters | — | **DELIVERED** — no confirmation of receipt from any seat; silence dated from Sep 24, 2026 |
 | 27 | Apr 6, 2026 | The Mechanic CE payment refused, and two questions: how a member follows DOE O 221.1B on a federal jobsite and the union contract; what in the contract protects a member who uses stop-work authority | NEIEP — the Payroll Administrator | No written reply. Oct 15, 2026: a phone call about the "unclaimed check" (reported) — about the payment, not the questions | **DELIVERED** — the questions unanswered; silence dated from Apr 6, 2026 |
 | 28 | Oct 15, 2026 | The refusal restated on the ground of training never received for a common workplace hazard; a request that the matter be escalated to the Board of Trustees; the Record of Silence in the body | NEIEP — the Payroll Administrator, for the Board of Trustees | — | **DELIVERED** — silence dated from Oct 15, 2026 |
+| 29 | Oct 15, 2026 | Five questions for the Board of Trustees, with the two stale rows of entry 28 corrected | NEIEP — the Payroll Administrator, for the Board of Trustees | — | **DELIVERED** — silence dated from Oct 15, 2026 |
 
-**Balance.** Twenty-eight entries. Ten responded in writing (entries 1, 3, 6, 11, 13, 14,
-15, 18, 21, 25), one received by act (9), one referred (10), thirteen delivered into
-silence (2, 4, 5, 12, 16, 17, 19, 20, 22, 23, 26, 27, 28), one misaddressed (7) — and
-**two disposed** (8, 24). *Recounted Oct 15, 2026 on entering 27–28 — was: ~~"Twenty-six
+**Balance.** Twenty-nine entries. Ten responded in writing (entries 1, 3, 6, 11, 13, 14,
+15, 18, 21, 25), one received by act (9), one referred (10), fourteen delivered into
+silence (2, 4, 5, 12, 16, 17, 19, 20, 22, 23, 26, 27, 28, 29), one misaddressed (7) — and
+**two disposed** (8, 24). *Recounted Oct 15, 2026 on entering 27–29 — was: ~~"Twenty-six
 entries … eleven delivered into silence (2, 4, 5, 12, 16, 17, 19, 20, 22, 23, 26)"~~.* *Recounted Sep 28, 2026 — was: ~~"Nine responded in writing, one received by act,
 one referred, twelve delivered into silence, one misaddressed."~~ One entry moved: entry
 6, to RESPONDED, on the Local's written reply of Jun 3, 2025 ("cannot find your withdraw
@@ -186,11 +188,12 @@ table, with its Sep 28 corrections, is kept in [CHANGES.md](CHANGES.md).*
 | 26 | DELIVERED — silence | Sep 24, 2026 | 21 |
 | 27 | DELIVERED — silence | Apr 6, 2026 | 192 |
 | 28 | DELIVERED — silence | Oct 15, 2026 | 0 |
+| 29 | DELIVERED — silence | Oct 15, 2026 | 0 |
 
-The thirteen silences, by age band: **three over a year** (630, 512, 500 days — the
+The fourteen silences, by age band: **three over a year** (630, 512, 500 days — the
 Jan 23, 2025 written refusal, with the employer; the May 21 license, with the employer's
 management and the Local jointly; the Jun 2 binder, with the Local), two at 91–365 (192
-days — NEIEP's payroll office, on the Apr 6 questions; 149 days — outside counsel), eight
+days — NEIEP's payroll office, on the Apr 6 questions; 149 days — outside counsel), nine
 at 0–90. The record does not just count its silences; it ages them, and the ages advance
 on their own.
 
@@ -368,7 +371,7 @@ without anyone recorded as deciding it should.
 14. **Closed Sep 25, 2026, same day.** The photograph pulled from the giver's own copy
     and published at annuity/exhibits/1000017953.jpg. The record claims nothing about
     its contents; it is the message, as sent.
-15. **Opened Oct 15, 2026 — the NEIEP message as sent.** Entry 28's Record of Silence
+15. **CLOSED Oct 15, 2026, the same day — the five questions sent at 20:17 UTC (entry 29).** The text of the item as opened follows. **Opened Oct 15, 2026 — the NEIEP message as sent.** Entry 28's Record of Silence
     says five questions are put to the Board of Trustees; the message did not carry
     them. They are staged, not sent: does any NEIEP course teach the recognition,
     assessment, and cleanup of rodent contamination in hoistways; under the Standard

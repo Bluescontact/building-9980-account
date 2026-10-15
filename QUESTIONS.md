@@ -40,7 +40,7 @@ got back.
 | Records request, Building 9980, Sep 5, 2026 | Acknowledged as FOIA 26-00666-PV. | The records → none yet; the statutory response period has passed. | 35 | 21 |
 | His union record, with a preservation notice, Sep 24, 2026 | — | Confirmation of receipt → none. | 21 | 26 |
 | Retirement hardship request, Sep 23, 2026 | Denied in writing, with provisions cited. | Expedited review, and who declined it → not addressed. The appeal is set for Dec 8, 2026. | 20 | 24, 25 |
-| The training payment, Apr 6 and Oct 15, 2026 | A phone call about the "unclaimed check." | How a member follows DOE O 221.1B and the union contract, and what protects stop-work authority → none. Escalation to the Board of Trustees → day 0. | 192 / 0 | 27, 28 |
+| The training payment, Apr 6 and Oct 15, 2026 | A phone call about the "unclaimed check." | How a member follows DOE O 221.1B and the union contract, and what protects stop-work authority → none. Escalation and five questions to the Board of Trustees → day 0. | 192 / 0 | 27–29 |
 
 ## What would close each
 
@@ -73,9 +73,9 @@ entered the day it arrives.
   copy has not been found (RECORD open item 1).
 - **The written refusal, Jan 23, 2025.** He cannot show in writing that it reached Kone
   (entry 2).
-- **NEIEP, Oct 15, 2026.** The record he sent says five questions go to the Board of
-  Trustees. The questions were not in the message, and two of its rows were out of date
-  (RECORD open item 15).
+- **NEIEP, Oct 15, 2026.** The record he sent at midday said five questions were going to
+  the Board of Trustees, but they weren't in it, and two of its rows were out of date. He
+  sent the questions and the corrections that afternoon (entry 29).
 
 ## Where the depth is
 

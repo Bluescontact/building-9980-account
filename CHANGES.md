@@ -19,6 +19,9 @@ heading that says where it came from. Newest change first.*
   Oct 15 dated the binder May 14, 2025 and counted the Jun 2 withdrawal as silence. Both
   were corrected on Sep 28 (entries 4 and 6); the stale forms came from a working ledger
   older than that correction. Entered in RECORD as sent, and in open item 15.
+- **NEIEP entry 29, the same afternoon.** The five questions went to NEIEP at 20:17 UTC,
+  closing open item 15. Their link to QUESTIONS.md was dead until this restatement was
+  pushed.
 - **Time in state recomputed** as of Oct 15, 2026. The Sep 25 table it replaces is kept
   below.
 - **The front page.** [QUESTIONS.md](QUESTIONS.md) added: every open question, the seat
