@@ -69,6 +69,9 @@ SEATS = {
     30: ("Every seat at once (To 9, Cc 8, Bcc 74)", "each holder named in the message, as listed in SEATS.md",
          "Who holds the duty to train an elevator mechanic for rodent contamination in a hoistway, and to pay for the wait while it's handled?",
          "Any seat's written answer to the root question."),
+    32: ("OGIS, National Archives (the federal FOIA ombudsman)", "the office (automatic replies only; no staff member has written)",
+         "Will OGIS help obtain an estimated completion date and rolling release on FOIA 26-00666-PV?",
+         "A staff reply from OGIS."),
     # Answered in part, with the question still open.
     1:  ("IUEC Local 131", "Marvin L. Regensberg, Business Representative",
          "Representation in writing for a refusal of unsafe work; Art. XXVIII Par. 4 and Art. XXVII Par. 4 were never named.",
@@ -103,6 +106,12 @@ SEATS = {
     21: ("NNSA FOIA", "Paula Vigil, who acknowledged the request",
          "The Building 9980 records for 2025 (FOIA 26-00666-PV); the 20-working-day response period has passed.",
          "The records, or a determination."),
+    31: ("NNSA FOIA", "Paula Vigil, Government Information Specialist",
+         "An estimated completion date for FOIA 26-00666-PV under 5 U.S.C. 552(a)(7)(B), and rolling release; the update promised Oct 21 \"at the end of next week\" hasn't arrived.",
+         "The promised update, an estimated date, or the records."),
+    33: ("DOE FOIA-Central (for the Office of Inspector General)", "the office",
+         "The OIG's file on 25-0737-C; the emailed request was returned the same day with a pointer to foia.gov.",
+         "None sought from the office. Refiling at foia.gov is the giver's step (RECORD open item 17)."),
     25: ("Board of Trustees, EC Annuity & 401(k) Retirement Plan", "via the NEI Benefits Office",
          "The appeal is queued for December 8, 2026; the expedited-review request, and who declined it, are unanswered.",
          "The Trustees' decision, and the name of whoever declined expedited review."),
@@ -137,7 +146,7 @@ def load():
 
     ledger = {}
     lstart = text.index("## 2. Gift ledger")
-    for line in text[lstart:text.index("**Balance.**", lstart)].splitlines():
+    for line in text[lstart:text.index("**Balance", lstart)].splitlines():
         cells = [c.strip() for c in line.split("|")]
         if len(cells) > 6 and cells[1].isdigit():
             ledger[int(cells[1])] = cells[3]
@@ -211,8 +220,9 @@ address, and that error is the giver's own. See [RECORD.md](RECORD.md).
 
 See [QUESTIONS.md](QUESTIONS.md#silences-that-are-mine): the unanswered NEIEP letter of
 September 2025, the misaddressed Governor letters, the unconfirmed delivery of the January
-23, 2025 refusal, and the September 5, 2026 concern, which may have gone to the wrong
-field office (RECORD open item 16).
+23, 2025 refusal, the September 5, 2026 concern, which may have gone to the wrong
+field office (RECORD open item 16), and the OIG file request returned on October 21,
+2026, with no refiling in this record (RECORD open item 17).
 """
 
 

@@ -3,7 +3,9 @@
 *Collapsed from the author's private working ledger as it stood on Aug 29, 2026; corrected
 Sep 28, 2026 (Version 3.1 — see the corrections list, now kept in [CHANGES.md](CHANGES.md);
 each correction is marked where it applies). NEIEP entries 27–28 and the time-in-state
-recount entered Oct 15, 2026. The open questions are set side by side on the front page,
+recount entered Oct 15, 2026. Entries 30–33 (the Oct 15 message to every seat; the
+Oct 21 FOIA follow-up, OGIS request, and emailed OIG records request) and the time-in-state
+recount entered Dec 5, 2026, Version 3.3. The open questions are set side by side on the front page,
 [QUESTIONS.md](QUESTIONS.md). Every row cites its source class.
 **IN HAND** = primary exhibit held. "Reported" = the giver's own narrative only, entered
 at that discount. Silence is not a state; it is the dated absence of movement.*
@@ -27,7 +29,7 @@ map" and "the sibling ledger" are the author's private working documents.*
 | Jan 20, 2025, 9:24 AM MST | Kone's written reply (Ferdinandus, cc Osterman): "This was brought up with our Safety Manager last week when first discovered. I'm already working with D&B on how we can complete this work in-line with Sandias standard procedures on this type of cleanup. We understand the additional safety training needed to preform this work, **but we need to establish who will be responsible for these additional cost and delays.**" — the employer's own written statement of the unassigned-cost question, five days before the restriction; recovered by the Sep 25, 2026 mailbox pass, which supersedes in place the account's earlier "the Feb 28 email is the only written employer response" (that claim now bounds to: the only written employer response *to the two written safety reports*) | Gmail — **IN HAND** (id 1948487cb5ab390f) |
 | Jan 22, 2025, 11:58 AM MST | The "Area bio hazard de contamination protocol" order from David Hidalgo, the general contractor's onsite project manager (his signature reads Site Superintendent) — to Kone, Sandia (a Sandia construction manager), and two B&D Industries addresses, cc the giver: "Kona: To have readily available mechanic/employees to operate and remove headers with" the hazmat teams the next day — the operation the Jan 22–23 refusal answered | Gmail — **IN HAND** (id 1948f61729de3bcc) |
 | Jan 22, 2025, 4:26 PM | Kevin asks the Local for help with a written refusal statement | Exhibit A — **IN HAND** |
-| Jan 22, 2025, 5:10 PM | Reply from iueclocal131@comcast.net, signed Marvin L. Regensberg: advised against writing; "only so much protection"; pointed to a MOD opening at TK | Exhibit A — **IN HAND** |
+| Jan 22, 2025, 5:10 PM | Reply from iueclocal131@comcast.net, signed Marvin L. Regensberg: advised against writing; "only so much protection"; pointed to a MOD opening at TK. *Quoted Dec 5, 2026:* "As for as a statement, if you put it in writing to KONE, they might fire you. Just tell them, you don't want to do that job and ask for other work. Don't write anything down. That is my advice." | Exhibit A — **IN HAND** (Gmail id 194907ef98f1c0e9, "RE: Right to Refusal," Jan 23, 2025, 00:10 UTC) |
 | Jan 23, 2025 | Written "Refusal to Perform Unsafe Work"; OSHA citations only (29 CFR 1910.134, 1910.132, 1977.12; OSHA 11(c)); no DOE authority cited. Written as a Google Doc, started the evening of Jan 22 and finished by 5:07 AM Jan 23; the Doc's version history dates it. *Added Sep 28, 2026:* delivery to Kone is not confirmed in writing. If Kone received the refusal, it was on paper or in person, and Kevin does not know which; the Local had his drafts the night before | Exhibit B — **IN HAND** (the Google Doc and its version history) |
 | Feb 20, 2025, 11:25 AM MST | 9980 Passenger Elevator Safety Walk — the general contractor's onsite project manager forwards Kevin the Dec 23–24, 2024 safety-walk emails, in which Sandia's industrial hygienist wrote on **Dec 24, 2024**: "The elevator shaft is classified as a PRCS due to electrical, and mechanical hazards. The shaft can be reclassified as a C7 if all recognized serious safety or health hazards have been eliminated prior to entry." Kone's operations manager had been copied in December; Kevin first saw the classification on this forward (*added Sep 28, 2026*). The forward's signature block carries the entity of record: "David Hidalgo, Site Superintendent, Botone Industries LLC… Applied Construction Technologies is a joint venture between B&D [Industries and Botone]" | Gmail — **IN HAND** (id 195249ba574cc919; lifted from "reported" by the Sep 25, 2026 mailbox pass; the signature block is the document that closes the GC identification — see SEATS) |
 | Feb 25, 2025, 8:37 AM MST | Kevin to Ferdinandus, no one else copied: "Permit Required Confined Space Job Shut Down" — access restricted pending PRCS classification per 1910.146; the worker restricted the hoistway himself and the site complied | Exhibit C — **IN HAND** (quoted in full inside D). *Corrected Sep 28, 2026: the time was given as 8:38 AM; the Sent copy reads 8:37 AM MST* |
@@ -90,9 +92,16 @@ map" and "the sibling ledger" are the author's private working documents.*
 | Oct 15, 2026 | A phone call from NEIEP about the "unclaimed check" | reported (named in the giver's same-day reply) |
 | Oct 15, 2026, 18:06 UTC | Reply on the same thread: "I received a phone call from NEIEP about the unclaimed check. I refused it. I have the right to leave a balance open on your account. My own accounting is that i never recieved adequate training for a common workplace hazard. Please escalate this matter to the board of trustees." The body carries "The Record of Silence — Building 9980, as of October 15, 2026." Two limits of what was sent, entered as sent: its last NEIEP line says five questions are put to the Board of Trustees, but the five questions were not in the message (they are staged, open item 15); and two of its rows came from a pre-Sep 28 ledger — it dates the binder May 14, 2025 (it was handed over Jun 2, entry 4) and calls the Jun 2 withdrawal a 500-day silence (the Local replied Jun 3, 2025, entry 6) | Gmail Sent — **IN HAND** (id 1a140be8f84999c5) |
 | Oct 15, 2026, 20:17 UTC | On the same thread, the five questions for the Board of Trustees: whether any NEIEP course teaches the recognition, assessment, and cleanup of rodent contamination in hoistways; under the Standard Agreement, whose duty that training is (the employer's, Art. XXVII Par. 4, or the joint program's); what a CE completion payment certifies; whether a refused payment can be voided, reissued, applied to a balance, written off, or escheated without the Trustees; and whether the Trustees will answer in writing, or name the body that will. The note corrects the two stale rows of the 18:06 message and asks that the payment be recorded as refused, not unclaimed, and not applied to the apprenticeship balance. Its link to QUESTIONS.md was not yet live when sent: the restatement had been committed but not pushed | Gmail Sent — **IN HAND** (id 1a14136eeb85b06a) |
-| Oct 15, 2026, 21:03 UTC | One group message, "Building 9980 — one question, the places it meets, and the dates it has waited": the root question; five meetings, each with the seats' own words side by side, the giver's work set between them, one thing to try, and where he'd be wrong; every seat named with its holder (from each organization's own page or correspondence, checked Oct 15, 2026), its question, and its dated silence; and the giver's own silences. To (9): the Sandia Field Office ECP (SFOEmployeeConcernsProgram@nnsa.doe.gov, first reached this day), NTESS ECP, the DOE OIG Hotline, Kone's Operations Manager, the IUEC General President's office, the IUEC General Secretary-Treasurer (iuechdq@iuec.org), the IUEC Assistant General President and Director of Safety (first reached this day), NNSA FOIA, NEIEP. Cc (8): the SFO ECP contact, ecp@nnsa.doe.gov, the DOE ECP Director, three at Kone, the IUEC Regional Director, EIWPF. Bcc: the Business Agents of 74 Locals. Local 131's address was not used (the Sep 2, 2026 commitment). No ask is made. The link to QUESTIONS.md shows the true address as text, but its href was stored as a Google redirect by the draft tool, entered as sent | Gmail Sent — **IN HAND** (id 1a141610ebbc2f14) |
+| Oct 15, 2026, 21:03 UTC | One group message, "Building 9980 — one question, the places it meets, and the dates it has waited": the root question; five meetings, each with the seats' own words side by side, the giver's work set between them, one thing to try, and where he'd be wrong; every seat named with its holder (from each organization's own page or correspondence, checked Oct 15, 2026), its question, and its dated silence; and the giver's own silences. To (9): the Sandia Field Office ECP (SFOEmployeeConcernsProgram@nnsa.doe.gov, first reached this day), NTESS ECP, the DOE OIG Hotline, Kone's Operations Manager, the IUEC General President's office, the IUEC General Secretary-Treasurer (iuechdq@iuec.org), the IUEC Assistant General President and Director of Safety (first reached this day), NNSA FOIA, NEIEP. Cc (8): the SFO ECP contact, ecp@nnsa.doe.gov, the DOE ECP Director, three at Kone, the IUEC Regional Director, EIWPF. Bcc: the Business Agents of 74 Locals. Local 131's address was not used (the Sep 2, 2026 commitment). No ask is made. The link to QUESTIONS.md shows the true address as text, but its href was stored as a Google redirect by the draft tool, entered as sent | Gmail Sent — **IN HAND** (id 1a141610ebbc2f14; thread 1a14153cb9a57b43, one message as of Dec 5, 2026) |
 | Oct 15, 2026 | *Routing finding, entered from DOE's own list.* The DOE ECP Contact List of September 2026 (energy.gov) gives the Sandia Field Office ECP as SFOEmployeeConcernsProgram@nnsa.doe.gov, gives ecp@nnsa.doe.gov as the **Savannah River** Field Office ECP (Aiken, SC), and marks EmployeeConcernsProgram@hq.doe.gov "For DOE HQ Employees Only." The Aug 29 omnibus and the Sep 5 concern for determination (entry 20) went to ecp@nnsa.doe.gov and the HQ address; the Aug 29 omnibus also copied the SFO contact by name, the Sep 5 concern did not. Whether the July 2026 list read the same is not established (it is no longer posted). Open item 16 | DOE ECP Contact List, Sept 2026 — **public, checked Oct 15, 2026** |
 | Oct 15, 2026, 21:04 UTC | The DOE OIG Hotline's automated acknowledgment of the group message, 27 seconds after it was sent: "This serves to acknowledge receipt of your message," with a pointer to the Hotline's complaint-processing page and "You may request an update on the status of your complaint by contacting the Hotline." No case number. Entered as received; an automated acknowledgment is a delivery fact, not a response of the seat (the Sep 5, 2026 rule). No bounce or other reply from any of the 91 addresses by the Oct 15 evening sync | Gmail — **IN HAND** (id 1a1416190ed6b6a7) |
+| Oct 21, 2026, 17:29 UTC | *Entered Dec 5, 2026.* FOIA 26-00666-PV follow-up to NNSA under 5 U.S.C. § 552(a)(7)(B): an estimated completion date, the status of the search by item and office, and rolling release; items 3 and 4 offered first without narrowing | Gmail Sent — **IN HAND** (id 1a15f83218e06af8) |
+| Oct 21, 2026, 17:32 UTC | *Entered Dec 5, 2026.* FOIA and Privacy Act request, by email to DOE FOIA-Central, for the OIG's complete file on 25-0737-C, any referral of it, records of communications with or about the giver, and any record behind the Sep 1, 2026 closure email | Gmail Sent — **IN HAND** (id 1a15f858449d9123) |
+| Oct 21, 2026, 17:39 UTC | NNSA FOIA in writing: the request is "1273 out of 1411 pending"; "currently out for a search for records to the site office assigned"; "I am unable to give you an estimated completion date, the site office assigned processes requests as they are received"; pointer to the FOIA Public Liaison and OGIS. The rolling-release question and the offer to prioritize not addressed | Gmail — **IN HAND** (id 1a15f8c4592368eb) |
+| Oct 21, 2026, 17:56 UTC | DOE FOIA-Central in writing: "At this time, DOE is not accepting FOIA requests via email. This applies to all requests. … please send new FOIAs here: https://www.foia.gov/." | Gmail — **IN HAND** (id 1a15f9b9d4c56752) |
+| Oct 21, 2026, 17:58 UTC | Request to OGIS (National Archives) for assistance with FOIA 26-00666-PV: an estimated completion date, the site office searched, and rolling release starting with items 3 and 4; NNSA copied; disclosure that the record is public and shared with news outlets. Two OGIS automatic replies (17:59, and 19:38 to the follow-up below) | Gmail Sent and Gmail — **IN HAND** (ids 1a15f9d4ef59dff9, 1a15f9e7c0f9be14) |
+| Oct 21, 2026, 19:19 UTC | NNSA FOIA in writing, copying OGIS: "My office has a meeting scheduled with the field office conducting the search to discuss an estimated date of completion your request. I will send and email update once our meeting has taken place at the end of next week." No such update in the mailbox as of Dec 5, 2026 | Gmail — **IN HAND** (id 1a15fe7deeebf2a9) |
+| Oct 21, 2026, 19:38 – 21:47 UTC | The giver asks NNSA for the invoice behind a statement he says Sandia made in writing to a journalist, that a third party performed the rodent-waste cleanup (his account; the journalist's document is not in this record). NNSA replies that this needs a new FOIA request and links the portal. The giver's reply restates his own account of the cleanup and training and says he will publish preformatted FOIA requests for journalists | Gmail — **IN HAND** (ids 1a15ff8ce7fea75b, 1a16067ee0b17b42, 1a1606eb61a285bc); the Sandia statement itself **reported** |
 
 ## 2. Gift ledger — entries and states
 
@@ -102,7 +111,7 @@ the seat whose it is.
 
 | # | Date | What left the giver's hands | To (seat) | What the seat did | State |
 |---|---|---|---|---|---|
-| 1 | Jan 22, 2025 | Request for help with a written refusal | Local 131 business representative | 5:10 PM reply: advised against writing; Art. XXVIII Par. 4 and Art. XXVII Par. 4 not named | **RESPONDED** — open |
+| 1 | Jan 22, 2025 | Request for help with a written refusal | Local 131 business representative | 5:10 PM reply: "Don't write anything down. That is my advice." (Gmail id 194907ef98f1c0e9); Art. XXVIII Par. 4 and Art. XXVII Par. 4 not named | **RESPONDED** — open |
 | 2 | Jan 23, 2025 | Written refusal, OSHA-cited | Kone (operations manager) | Verbal only, as reported | **DELIVERED** — silence since Jan 23, 2025. *Caveat added Sep 28, 2026: delivery to Kone is not confirmed in writing; if Kone received the refusal it was on paper or in person, and Kevin does not know which* |
 | 3 | Feb 25, 2025 | Written stop-work over custody of a permit-required space | Kone — emailed to his supervisor, no one else copied (~~Kone; permit contractor; the site~~ *corrected Sep 28, 2026*) | Feb 28 written reply: "Whose permit are we on" (assigned to Osterman); no DOE route named | **RESPONDED** — custody outcome unrecorded |
 | 4 | Jun 2, 2025 | The printed binder, 40 pages (photographed May 14, 2025): notice, executive summary, template | Local 131 — handed in person to the Business Representative, no receipt | — | **DELIVERED** — silence since Jun 2, 2025. *Corrected Sep 28, 2026 — was dated May 14, 2025, to "Local 131 Leadership," silence since May 14* |
@@ -131,9 +140,18 @@ the seat whose it is.
 | 27 | Apr 6, 2026 | The Mechanic CE payment refused, and two questions: how a member follows DOE O 221.1B on a federal jobsite and the union contract; what in the contract protects a member who uses stop-work authority | NEIEP — the Payroll Administrator | No written reply. Oct 15, 2026: a phone call about the "unclaimed check" (reported) — about the payment, not the questions | **DELIVERED** — the questions unanswered; silence dated from Apr 6, 2026 |
 | 28 | Oct 15, 2026 | The refusal restated on the ground of training never received for a common workplace hazard; a request that the matter be escalated to the Board of Trustees; the Record of Silence in the body | NEIEP — the Payroll Administrator, for the Board of Trustees | — | **DELIVERED** — silence dated from Oct 15, 2026 |
 | 29 | Oct 15, 2026 | Five questions for the Board of Trustees, with the two stale rows of entry 28 corrected | NEIEP — the Payroll Administrator, for the Board of Trustees | — | **DELIVERED** — silence dated from Oct 15, 2026 |
-| 30 | Oct 15, 2026 | The group message: the root question, five meetings, every seat named with its question and dated silence, the giver's own silences; no ask | Seventeen seats on one thread (To 9, Cc 8) and the Business Agents of 74 Locals (Bcc) | Oct 15, 21:04 UTC: the OIG Hotline's automated acknowledgment, no case number (a delivery fact, not a response of the seat) | **DELIVERED** — silence dated from Oct 15, 2026 |
+| 30 | Oct 15, 2026 | The group message: the root question, five meetings, every seat named with its question and dated silence, the giver's own silences; no ask | Seventeen seats on one thread (To 9, Cc 8) and the Business Agents of 74 Locals (Bcc) | Oct 15, 21:04 UTC: the OIG Hotline's automated acknowledgment, no case number (a delivery fact, not a response of the seat) | **DELIVERED** — no reply on the thread from any seat; silence dated from Oct 15, 2026 |
+| 31 | Oct 21, 2026 | FOIA 26-00666-PV follow-up: an estimated completion date under 5 U.S.C. § 552(a)(7)(B), search status, rolling release, two items offered first | NNSA FOIA (Government Information Specialist) | Same day: "1273 out of 1411 pending," no estimated date; then an update promised after a meeting with the field office "at the end of next week" | **RESPONDED** — the estimated date and rolling-release questions open; the promised update not received, dated from Oct 21, 2026 |
+| 32 | Oct 21, 2026 | Request for FOIA mediation assistance on 26-00666-PV | OGIS, National Archives and Records Administration | Automatic replies only | **DELIVERED** — silence dated from Oct 21, 2026 |
+| 33 | Oct 21, 2026 | FOIA and Privacy Act request for the OIG's file on 25-0737-C, by email | DOE FOIA-Central (for the Office of Inspector General) | Same day: email requests not accepted; file at foia.gov | **RESPONDED** — returned to the portal; no refiling in this record (open item 17) |
 
-**Balance.** Thirty entries. Ten responded in writing (entries 1, 3, 6, 11, 13, 14,
+**Balance, December 5, 2026.** Thirty-three entries. Twelve responded in writing
+(entries 1, 3, 6, 11, 13, 14, 15, 18, 21, 25, 31, 33), one received by act (9), one
+referred (10), sixteen delivered into silence (2, 4, 5, 12, 16, 17, 19, 20, 22, 23, 26,
+27, 28, 29, 30, 32), one misaddressed (7), and **two disposed** (8, 24). *Recounted by
+script Dec 5, 2026 on entering 30–33. The Oct 15 balance follows unedited.*
+
+**Balance as of Oct 15, 2026.** Thirty entries. Ten responded in writing (entries 1, 3, 6, 11, 13, 14,
 15, 18, 21, 25), one received by act (9), one referred (10), fifteen delivered into
 silence (2, 4, 5, 12, 16, 17, 19, 20, 22, 23, 26, 27, 28, 29, 30), one misaddressed (7) — and
 **two disposed** (8, 24). *Recounted Oct 15, 2026 on entering 27–30 — was: ~~"Twenty-six
@@ -161,46 +179,51 @@ and what the entries *asked* was never answered. Acted on; never accounted for. 
 state in this table is an instance of that pair.
 
 **Time in state** (days each open entry has sat in its current state, computed by script
-from the table's own dates, as of October 15, 2026 — the measurement that converts
-"the process is slow" from testimony into record). *Recomputed Oct 15, 2026; the Sep 25
-table, with its Sep 28 corrections, is kept in [CHANGES.md](CHANGES.md).*
+from the table's own dates, as of December 5, 2026 — the measurement that converts
+"the process is slow" from testimony into record). *Recomputed Dec 5, 2026; the Oct 15
+table is kept in [CHANGES.md](CHANGES.md).*
 
 | Entry | State | In this state since | Days |
 |---|---|---|---|
-| 1 | RESPONDED — open | Jan 22, 2025 | 631 |
-| 2 | DELIVERED — silence | Jan 23, 2025 | 630 |
-| 3 | RESPONDED — open | Feb 28, 2025 | 594 |
-| 4 | DELIVERED — silence | Jun 2, 2025 | 500 |
-| 5 | DELIVERED — silence | May 21, 2025 | 512 |
-| 6 | RESPONDED — open | Jun 3, 2025 | 499 |
-| 9 | RECEIVED — open | Nov 4, 2025 | 345 |
-| 10 | REFERRED — open | Dec 30, 2025 | 289 |
-| 11 | RESPONDED — open | Jan 16, 2026 | 272 |
-| 12 | DELIVERED — silence | May 19, 2026 | 149 |
-| 13 | RESPONDED — open | Aug 31, 2026 | 45 |
-| 14 | RESPONDED — questions open | Sep 1, 2026 | 44 |
-| 15 | RESPONDED — open | Sep 2, 2026 | 43 |
-| 16 | DELIVERED — silence | Sep 2, 2026 | 43 |
-| 17 | DELIVERED — silence | Sep 2, 2026 | 43 |
-| 18 | RESPONDED — members silent | Sep 3, 2026 | 42 |
-| 19 | DELIVERED — silence | Sep 3, 2026 | 42 |
-| 20 | DELIVERED — silence | Sep 5, 2026 | 40 |
-| 21 | RESPONDED — records pending | Sep 10, 2026 | 35 |
-| 22 | DELIVERED — silence | Sep 5, 2026 | 40 |
-| 23 | DELIVERED — silence | Sep 10, 2026 | 35 |
-| 25 | RESPONDED — queued for Dec 8 | Sep 25, 2026 | 20 |
-| 26 | DELIVERED — silence | Sep 24, 2026 | 21 |
-| 27 | DELIVERED — silence | Apr 6, 2026 | 192 |
-| 28 | DELIVERED — silence | Oct 15, 2026 | 0 |
-| 29 | DELIVERED — silence | Oct 15, 2026 | 0 |
-| 30 | DELIVERED — silence | Oct 15, 2026 | 0 |
+| 1 | RESPONDED — open | Jan 22, 2025 | 682 |
+| 2 | DELIVERED — silence | Jan 23, 2025 | 681 |
+| 3 | RESPONDED — open | Feb 28, 2025 | 645 |
+| 4 | DELIVERED — silence | Jun 2, 2025 | 551 |
+| 5 | DELIVERED — silence | May 21, 2025 | 563 |
+| 6 | RESPONDED — open | Jun 3, 2025 | 550 |
+| 9 | RECEIVED — open | Nov 4, 2025 | 396 |
+| 10 | REFERRED — open | Dec 30, 2025 | 340 |
+| 11 | RESPONDED — open | Jan 16, 2026 | 323 |
+| 12 | DELIVERED — silence | May 19, 2026 | 200 |
+| 13 | RESPONDED — open | Aug 31, 2026 | 96 |
+| 14 | RESPONDED — questions open | Sep 1, 2026 | 95 |
+| 15 | RESPONDED — open | Sep 2, 2026 | 94 |
+| 16 | DELIVERED — silence | Sep 2, 2026 | 94 |
+| 17 | DELIVERED — silence | Sep 2, 2026 | 94 |
+| 18 | RESPONDED — members silent | Sep 3, 2026 | 93 |
+| 19 | DELIVERED — silence | Sep 3, 2026 | 93 |
+| 20 | DELIVERED — silence | Sep 5, 2026 | 91 |
+| 21 | RESPONDED — records pending | Sep 10, 2026 | 86 |
+| 22 | DELIVERED — silence | Sep 5, 2026 | 91 |
+| 23 | DELIVERED — silence | Sep 10, 2026 | 86 |
+| 25 | RESPONDED — queued for Dec 8 | Sep 25, 2026 | 71 |
+| 26 | DELIVERED — silence | Sep 24, 2026 | 72 |
+| 27 | DELIVERED — silence | Apr 6, 2026 | 243 |
+| 28 | DELIVERED — silence | Oct 15, 2026 | 51 |
+| 29 | DELIVERED — silence | Oct 15, 2026 | 51 |
+| 30 | DELIVERED — silence | Oct 15, 2026 | 51 |
+| 31 | RESPONDED — promised update not received | Oct 21, 2026 | 45 |
+| 32 | DELIVERED — silence | Oct 21, 2026 | 45 |
+| 33 | RESPONDED — returned to the portal | Oct 21, 2026 | 45 |
 
-The fifteen silences, by age band: **three over a year** (630, 512, 500 days — the
+The sixteen silences, by age band: **three over a year** (681, 563, and 551 days — the
 Jan 23, 2025 written refusal, with the employer; the May 21 license, with the employer's
-management and the Local jointly; the Jun 2 binder, with the Local), two at 91–365 (192
-days — NEIEP's payroll office, on the Apr 6 questions; 149 days — outside counsel), ten
-at 0–90. *Entry 20's silence may be a misaddress (open item 16).* The record does not just count its silences; it ages them, and the ages advance
-on their own.
+management and the Local jointly; the Jun 2 binder, with the Local); seven at 91–365 (243
+days, NEIEP's payroll office on the Apr 6 questions; 200, outside counsel; 94, 94, and 93,
+the General President's office on the Sep 2–3 filings; 91 and 91, the Business Agents and
+the NNSA concern of Sep 5); six at 0–90 (the Sep 10 packet, the Sep 24 records request,
+the three Oct 15 entries, and OGIS). *Entry 20's silence may be a misaddress (open item 16).* The record does not just count its silences; it ages
+them, and the ages advance on their own.
 
 **The receipt line.** The balance above publishes as a receipt, not a handle, under the
 three conditions any running count owes its reader: every entry is dated; every entry
@@ -234,8 +257,10 @@ NNSA Sandia Field Office Manager · DOE Enterprise Assessments (Dupuy; Olah) · 
 | IUEC Regional Director; IUEC headquarters | Sep 24–25, 2026 | Silence as of Sep 25, 2026 — no confirmation of receipt | — | The complete union record requested; preservation notice served |
 | EC Annuity & 401(k) Plan (Empower; NEI Benefits Office; Trustees) | Sep 23–25, 2026 | Rejection in writing ("No funds available"); the appeal procedures; "received and forwarded"; then a signed, provision-citing denial letter (Sep 25) setting the Trustee date — December 8, 2026 — and passing over the expedited-review request in silence | Plan No. 770430-01; Work Item ID 36804743 | A different question than the rest of this table — not the reports' accounting but the floor: whether the Plan that holds the giver's deferred wages opens before age 55 for a member the trade is finished with |
 | NEIEP (Payroll; for the Board of Trustees — John Faure, Chairman; Larry J. McGann, Co-Chairman, per neiep.org, Oct 15, 2026) | Apr 6 – Oct 15, 2026 | Apr 6 questions: no written reply. Oct 15: a phone call about the "unclaimed check" (reported); the refusal restated and escalation to the Board of Trustees requested in writing the same day | — | The training question put to the program that trains the trade: whether rodent contamination in hoistways was ever in the curriculum, and whether a refused completion payment can be closed without the Trustees |
+| DOE FOIA-Central (for the OIG's records) | Oct 21, 2026 | Same day, in writing: email FOIA requests not accepted; file at foia.gov | — | A procedure: the route moved to a portal; no refiling in this record |
+| OGIS, National Archives (the FOIA ombudsman) | Oct 21, 2026 | Two automatic replies | — | Mediation on FOIA 26-00666-PV requested; no staff reply |
 
-Fifteen venues, January 2025 – October 2026 (the fourteenth holds the floor question,
+*Dec 5, 2026: seventeen venues, January 2025 – December 2026, with DOE FOIA-Central and OGIS entered from the Oct 21 mailbox; both answered, where they answered, with a procedure. The Oct 15 text follows.* Fifteen venues, January 2025 – October 2026 (the fourteenth holds the floor question,
 not the reports' accounting — entered because it is a seat, it answered in writing, and
 the same states apply; the fifteenth, NEIEP, entered Oct 15, 2026, holds the training
 question at its source). Every venue that answered, answered with a jurisdiction or
@@ -329,6 +354,12 @@ without anyone recorded as deciding it should.
 10. Pinpoint verification: DOE O 221.1B ¶5.a(7)(b) (the OIG referral duty) and
     10 CFR 851.20(b)(8)–(9) — both cited in the account at pinpoint level; the orders
     are right, the paragraph numbers not yet independently verified.
+    *Partly closed Dec 5, 2026:* 10 CFR 851.20(b)(8) (declining a task posing an
+    imminent risk of death or serious physical harm) and (b)(9) (stopping work on
+    discovering exposures to imminently dangerous conditions or other serious hazards)
+    rechecked against the published regulation text (Cornell LII, 10 CFR § 851.20) and
+    confirmed at those paragraph numbers. DOE O 221.1B ¶5.a(7)(b) remains unverified at
+    pinpoint level.
 11. **CLOSED Sep 9, 2026.** All three originals recovered and exported from Gmail
     as raw MIME with SHA-256 hashes (`eml-preservation-2026-09-09/`, manifest in
     the folder): the 1:39 PM reply (Local's address), the 1:44 PM reply (personal
@@ -395,6 +426,12 @@ without anyone recorded as deciding it should.
     went to Savannah River, entry 20 is restated as a misaddress, the giver's own, and the
     concern is resent to the SFO address.
 
+17. **Opened Dec 5, 2026 — the OIG file request.** DOE FOIA-Central returned the
+    emailed FOIA and Privacy Act request of Oct 21, 2026 (entry 33) and pointed to
+    foia.gov. Whether it was refiled there is not in this record. If it was, enter the
+    portal's tracking number; if not, the request stands unfiled, and that silence is the
+    giver's.
+
 ## 6. Cost account (kept apart — developed in [COST.md](COST.md))
 
 *Corrected Sep 28, 2026; the Version 3 wording follows in a note.*
@@ -414,7 +451,10 @@ wages, on his own account. About six and a half years in the trade (from October
 21. Put out of his housing without notice on July 25, 2025; living in a bus since. The
 reachable portion of his retirement, about $40,000, withdrawn; about $142,000 in union
 annuity money locked until retirement age; the Sep 2026 hardship request rejected and
-under appeal to the Trustees in December. The crisis is ongoing. Stated so the account is
+under appeal to the Trustees in December. ~~The crisis is ongoing.~~ *Superseded Dec 5,
+2026, on Kevin's statement, at the giver's discount: he has already gotten through the
+stretch where he needed that money to survive; the appeal, heard December 8, stands for
+the members behind him on the locked side of the 2011 line.* Stated so the account is
 complete; not transferred.
 
 *Superseded Sep 28, 2026 — the Version 3 wording, except the words about the housing

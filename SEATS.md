@@ -76,3 +76,8 @@ named in a federal record by the giver (OIG narrative, Sep 3, 2025, identity dis
 consented) — for them, public naming repeats a federal filing; it does not create a first
 disclosure. The holder and oversight seats are named from dated public documents (org
 charts, contact lists) and rest on that rule alone.
+
+*Added Dec 5, 2026, on Kevin's ruling ("LinkedIn passes"):* a person's own LinkedIn
+profile or post counts as their own published page, so a person may be named from it, with
+the date it was read. A LinkedIn source is entered as **reported** until the page is
+rechecked, and never carries a personal contact detail.

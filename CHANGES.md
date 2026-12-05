@@ -1,11 +1,252 @@
 # Changes — what was corrected, and when
 
-*Created October 15, 2026. The version history, the superseded wording, and the
+*Created October 15, 2026; Version 3.3 entry added December 5, 2026. The version history, the superseded wording, and the
 corrections list used to sit on the front of the README, ahead of the finding. They were
 moved here, unedited, so the front page can open on the questions
 ([QUESTIONS.md](QUESTIONS.md)) and the finding ([README.md](README.md)). Nothing in this
 file was rewritten; each block below is the text as it stood in Version 3.1, under a
 heading that says where it came from. Newest change first.*
+
+## December 5, 2026 — Version 3.3: three doors, one record
+
+*Why.* By December 2026 most readers arrived from LinkedIn posts that linked straight to
+QUESTIONS.md and annuity/: mechanics, foremen, safety leads, and people at the companies
+and offices named. The Version 3.2 front page opened on version notes and a falsifier,
+used the record's private vocabulary throughout, kept the most usable material two
+folders down, and still read as of October 15. Nothing in the record changed shape; the
+front did.
+
+- **README.md rewritten** as a plain-language entry page with three doors: for the
+  person on the job, for the offices holding the duty, and for the person checking the
+  record. The Version 3.2 README moved, unedited, to [FINDING.md](FINDING.md). Every
+  existing file path is unchanged, so outside links keep working.
+- **[FOR-THE-NEXT-MECHANIC.md](FOR-THE-NEXT-MECHANIC.md) added.** It gathers, in trade
+  language, the rulebook question (OSHA or 10 CFR 851), how to put a stop-work in
+  writing, NEBA 2022–2027 Article XXVIII Paragraph 4 and Article XXVII Paragraph 4, the
+  routes above the employer with their deadlines, and the short form of the rodent
+  decontamination draft. Every item points back to its source here; nothing new is
+  claimed.
+- **[TERMS.md](TERMS.md) added:** the record's own words, one line each.
+- **QUESTIONS.md restated as of December 5, 2026.** Ages advanced by script (+51 days on
+  every Oct 15 age). A new section, **the 2011 line**, puts the retirement plan's
+  question to the Trustees as a question for every member who came into the trade after
+  2011. The Oct 15 message to every seat keeps its own row, aged. The NNSA FOIA row carries
+  the Oct 21 exchange. The giver's own silence on the OIG file is added. The Oct 15 page is
+  kept whole below.
+- **Three ledger entries from the mailbox, 31–33,** entered on this restatement from
+  Gmail, with message ids in RECORD's timeline, and entry 30 (the Oct 15 message to every
+  seat, entered Oct 15) brought current: DELIVERED, no reply on its thread in 51 days. The Oct 21 FOIA follow-up to NNSA (31,
+  RESPONDED: number 1,273 of 1,411, no estimated date, an update promised "at the end of
+  next week" and not received); the Oct 21 request to OGIS (32, automatic replies only);
+  and the Oct 21 emailed FOIA/Privacy Act request for the OIG's 25-0737-C file (33,
+  RESPONDED: returned, file at foia.gov). Balance recounted by script: thirty-three
+  entries, twelve responded, one received, one referred, sixteen delivered into silence,
+  one misaddressed, two disposed. Two venues added (seventeen). Open item 17 opened.
+  **For Kevin's review before push:** these entries rest on his mailbox as read on Dec 5;
+  any reply that arrived through another channel would change them.
+- **"The crisis is ongoing" superseded** in RECORD §6 and COST.md, on Kevin's statement of
+  Dec 5, 2026, at the giver's discount: he has already gotten through the stretch where he
+  needed the money; the appeal stands for the members behind him. The same words stay
+  unedited in [FINDING.md](FINDING.md), the moved Version 3.2 page, and this note is their
+  correction.
+- **annuity/README.md** opens on the 2011 line in plain words, with the Plan Document
+  sections the Plan's own letter quotes. The pre-2011 six-month rule stated in the appeal
+  is marked as not yet confirmed by any Plan document in this record.
+- **RECORD open item 10, partly closed:** 10 CFR 851.20(b)(8) and (b)(9) confirmed at
+  those paragraph numbers against the published regulation text. DOE O 221.1B
+  ¶5.a(7)(b) still unverified.
+- **Not entered, deliberately:** the statement the giver says Sandia made in writing to a
+  journalist about who performed the cleanup. It is noted in the Oct 21 timeline row as
+  his account; the journalist's document is not in hand.
+- **[WHO-WAS-ASKED.md](WHO-WAS-ASKED.md) added:** every named person the question was put
+  to, with their reply or dated silence, from the ledger (Part 1, in hand) and from a
+  December 3 read of the LinkedIn Comments tab (Part 2, reported; not rechecked Dec 5).
+- **Language pass, two readings (Dec 5, 2026).** The front pages were read through two
+  lenses and realigned where they agreed: Kevin's (the question goes forward, not the
+  person; nothing owed back; a yes or a no closes it; a silence says nothing about why;
+  an employer and a union both hold a responsibility) and Michelle's (what a decent
+  stranger understands in 30 seconds; less weight from counts and links; the "how"
+  forward; a tap on the shoulder, not a hand). The README now opens on the question and
+  the gift terms, with the January 2025 story under "Where the question came from," an
+  "If you want to help" section, and the office list moved down. QUESTIONS.md opens with
+  what would close each question, ahead of the tables. Day-counts were taken out of the
+  opening sentences of README and QUESTIONS and stay in the tables. "Never answered"
+  became "has not been answered in writing, as of December 5, 2026." In WHO-WAS-ASKED.md
+  Part 2 now says that a post's author owes no reply, and the impression counts moved to
+  one note. TERMS.md gained "Closure," a second sense of "the floor," and a
+  narrower "Giver" that no longer says "every item." No fact, date, number, or citation
+  changed.
+- **Two lines of work joined, Dec 5, 2026.** Version 3.3 was first built on the public
+  Version 3.2, which did not yet hold the three local commits of Oct 15 (entry 30 with its
+  holders named, the NNSA routing finding as open item 16, SILENCES.md, and the OIG
+  Hotline's automatic acknowledgment). It was rebuilt on top of them. Entry 30 keeps its
+  Oct 15 row; the Dec 5 build's own open item 16 (the OIG file) is open item 17; the
+  Oct 15 copies kept below are the pages as they stood locally on Oct 15; SILENCES.md is
+  regenerated from the Dec 5 ledger; and the IUEC's Director of Safety is back in "What
+  would close each." No fact, date, number, or citation changed in the joining.
+- **Checked against the sources before push, Dec 5, 2026.** annuity/README.md: the New
+  Annuity's payment events now match the Plan's Sep 24–25 letters, which name age 55 with
+  a pension or Social Security retirement, and a Social Security disability award, and
+  nothing more. Version 3.2 read: ~~"which the Plan pays only at retirement, on an SSDI
+  award, or at death"~~. "Quoted whole" became "quoted, in relevant part," since the letter
+  quotes Section 6.3(b)(3)(C) with ellipses. In WHO-WAS-ASKED.md: entry 5 moved off the
+  operations manager's row to Kone management (not identified), Brad Smith's Feb 28, 2025
+  written reply added (entry 3), the Local-address sentence corrected against entry 18,
+  and the Trustees' row aligned to the ledger (Sep 25, 71 days). TERMS.md's name gate now
+  matches SEATS.md, and its 2011 line drops "at death."
+- **The Jan 22, 2025 quote sourced.** "Don't write anything down. That is my advice." stood on the front pages with only a paraphrase behind it in RECORD. Kevin named the source on Dec 5, 2026; the reply was found in his Gmail (id 194907ef98f1c0e9, the Exhibit A thread) and its words entered in the timeline and at entry 1.
+- **Naming gate: LinkedIn, Dec 5, 2026.** On Kevin's ruling ("LinkedIn passes"), a person's own LinkedIn profile or post counts as their own published page. Added to SEATS.md's naming gate and TERMS.md. This is the basis for the Plan Trustees and the Part 2 names in WHO-WAS-ASKED.md, which stay reported until rechecked.
+- **MANIFEST.sha256 regenerated** for this restatement.
+
+## From QUESTIONS.md — the page as it stood on October 15, 2026 (Version 3.2)
+
+> # Building 9980 — the questions
+>
+> *Kevin Mears · as of October 15, 2026 · ages are days since the question was asked, or
+> since its seat last moved. Every row points to its entry in the [RECORD.md](RECORD.md)
+> ledger, where the source is cited.*
+>
+> **Everything he reported was acted on. Nothing he asked was answered.**
+>
+> ## The root question
+>
+> **Who holds the duty to train an elevator mechanic for rodent contamination in a
+> hoistway, and to pay for the wait while it is handled?**
+>
+> | Asked of | When | What came back |
+> |---|---|---|
+> | Local 131 | Jan 15–17, 2025 | "Leave the mouse droppings untouched. I would wear a mask." Then: "You could simply ask for extra PPE." |
+> | Kone, the employer | Jan 16 and 20, 2025 | "We understand the additional safety training needed to preform this work, but we need to establish who will be responsible for these additional cost and delays." No training followed. |
+> | Local 131 | Jan 22, 2025 | "Don't write anything down. That is my advice." |
+> | The Business Agents of 74 Locals, with a draft procedure | Sep 5, 2026 | Two automatic replies. No seat answered. 40 days. |
+> | NEIEP, the industry's training program, for its Board of Trustees | Apr 6 and Oct 15, 2026 | A phone call about the uncashed payment. No written answer. 192 days; the escalation, 0. |
+>
+> Four seats, twenty-one months. The employer wrote that training was needed. No seat has
+> written that the duty is its own.
+>
+> On October 15, 2026, the question went to every seat at once, on one thread, each holder
+> named with the question and the dated silence (entry 30). One person sits on both sides of
+> it: Larry J. McGann is listed as the IUEC's General Secretary-Treasurer and as NEIEP's
+> Trustee Co-Chairman.
+>
+> ## Side by side
+>
+> The left column is what each report set moving. The right column is what each question
+> got back.
+>
+> | Report | Reported → what was done | Asked → what came back | Age | Entry |
+> |---|---|---|---|---|
+> | Rodent contamination, Jan 15–20, 2025 | The site ordered a hazmat cleanup for Jan 23. The hazard was cleaned and the work went on, on a verbal approval (his account). | Training, a respirator, and who pays for the delay → "who will be responsible for these additional cost and delays." Never assigned in writing. | 633 | timeline, Jan 20, 2025 |
+> | Written refusal, Jan 23, 2025 | The operation it refused went forward; the hazard was addressed. | What became of the refusal → no written response. Delivery is unconfirmed in writing. | 630 | 2 |
+> | Confined-space restriction, Feb 25, 2025 | The site complied. Work resumed under a permit around Mar 25–27. | Whose permit governed the shaft from Dec 2024 → Kone's own question, "Whose permit are we on," assigned and never answered. The 26 hours → "will thus be paid for." No payment followed. | 594 | 3 |
+> | The binder and template, May 21 – Jun 2, 2025 | — | A sentence from Kone management, and from the Local, about the template → none. | 500 / 512 | 4, 5 |
+> | Named narrative to the DOE Inspector General, Sep 2025 | Complaint 25-0737-C opened, and closed. | The date of closure, its basis, and whether the safety allegation was referred → "No other information can be provided by our office." | 44 | 8, 14 |
+> | Account and timeline to the IUEC, Dec 30, 2025 | Forwarded: "I will make sure Frank sees this." | An answer from the General President's office → none. | 289 | 10 |
+> | The published account, to eleven seats, Aug 29, 2026 | The Inspector General closed its complaint within three days. | An employee concern for determination, NNSA → none. | 40 | 13, 20 |
+> | The Business Representative's conduct, Sep 2–10, 2026 | He replied five times on Sep 3, including "Keep running your mouth and I will keep insulting you." | Four questions and two requests to the General President; two charge forms to the membership → none. | 43 / 42 / 35 | 17, 19, 23 |
+> | Records request, Building 9980, Sep 5, 2026 | Acknowledged as FOIA 26-00666-PV. | The records → none yet; the statutory response period has passed. | 35 | 21 |
+> | His union record, with a preservation notice, Sep 24, 2026 | — | Confirmation of receipt → none. | 21 | 26 |
+> | Retirement hardship request, Sep 23, 2026 | Denied in writing, with provisions cited. | Expedited review, and who declined it → not addressed. The appeal is set for Dec 8, 2026. | 20 | 24, 25 |
+> | Every seat at once, by name, Oct 15, 2026 | — | The root question, five meetings, and each holder's dated silence, with nothing asked → day 0. | 0 | 30 |
+> | The training payment, Apr 6 and Oct 15, 2026 | A phone call about the "unclaimed check." | How a member follows DOE O 221.1B and the union contract, and what protects stop-work authority → none. Escalation and five questions to the Board of Trustees → day 0. | 192 / 0 | 27–29 |
+>
+> ## What would close each
+>
+> A written answer from the seat that holds it, entered the day it arrives:
+>
+> - **Kone** — who pays for the training and the delay; whose permit governed the shaft;
+>   whether the 26 hours were paid; a sentence about the template.
+> - **The DOE Inspector General** — the date and basis of the 25-0737-C closure, and whether
+>   the safety allegation was referred under DOE O 221.1B.
+> - **The NNSA Employee Concerns Program** — a determination, or a case number.
+> - **NNSA FOIA** — the Building 9980 records for 2025.
+> - **The IUEC General President** — answers to the Sep 2 questions (a)–(d) and the Sep 3
+>   requests.
+> - **The Business Agents** — each seat's judgment under Art. XVIII §2, and whether the
+>   procedure is used or bettered.
+> - **The Plan's Trustees** — the Dec 8 decision, and the name of whoever declined
+>   expedited review.
+> - **NEIEP's Board of Trustees** (John Faure, Chairman; Larry J. McGann, Co-Chairman) —
+>   whether its curriculum trains for this hazard, and the disposition of the refused payment,
+>   or the name of the seat that holds them.
+> - **The IUEC's Director of Safety** (Eric W. McClaskey) — whether the union holds a
+>   procedure or training for rodent contamination in hoistways.
+>
+> Any substantive written answer to any of these breaks the finding above, and will be
+> entered the day it arrives.
+>
+> ## Silences that are mine
+>
+> - **NEIEP, Sep 2, 2025.** Its payroll office asked for an address. He never replied.
+> - **The Governor of New Mexico, Aug–Sep 2025.** Three letters went to a misspelled
+>   address. His error (entry 7).
+> - **IUEC outside counsel, May 19, 2026.** The closure note is in his essay, but the sent
+>   copy has not been found (RECORD open item 1).
+> - **The written refusal, Jan 23, 2025.** He cannot show in writing that it reached Kone
+>   (entry 2).
+> - **NEIEP, Oct 15, 2026.** The record he sent at midday said five questions were going to
+>   the Board of Trustees, but they weren't in it, and two of its rows were out of date. He
+>   sent the questions and the corrections that afternoon (entry 29).
+>
+> - **NNSA, Sep 5, 2026.** DOE's current list gives the address his concern went to as the
+>   Savannah River Field Office's, not Sandia's. If so, that silence is his own misaddress
+>   (RECORD open item 16).
+> - **The IUEC's Director of Safety.** Never written to until Oct 15, 2026.
+>
+> ## Where the depth is
+>
+> [README.md](README.md) — the finding in full · [SILENCES.md](SILENCES.md) — every silence,
+> by seat and holder · [RECORD.md](RECORD.md) — the timeline, the ledger, and the age of every
+> silence · [SEATS.md](SEATS.md) — who holds what ·
+> [COST.md](COST.md) — who paid · [REFERENCE.md](REFERENCE.md) — the rules and contract
+> clauses · [CHANGES.md](CHANGES.md) — what was corrected, and when.
+>
+> *Terms: a **seat** is a role that holds a decision, not a person. **Silence** is not a
+> state; it is the dated absence of an answer.*
+
+## From RECORD §2 — the time-in-state table as of October 15, 2026
+
+**Time in state** (days each open entry has sat in its current state, computed by script
+from the table's own dates, as of October 15, 2026 — the measurement that converts
+"the process is slow" from testimony into record). *Recomputed Oct 15, 2026; the Sep 25
+table, with its Sep 28 corrections, is kept in [CHANGES.md](CHANGES.md).*
+
+| Entry | State | In this state since | Days |
+|---|---|---|---|
+| 1 | RESPONDED — open | Jan 22, 2025 | 631 |
+| 2 | DELIVERED — silence | Jan 23, 2025 | 630 |
+| 3 | RESPONDED — open | Feb 28, 2025 | 594 |
+| 4 | DELIVERED — silence | Jun 2, 2025 | 500 |
+| 5 | DELIVERED — silence | May 21, 2025 | 512 |
+| 6 | RESPONDED — open | Jun 3, 2025 | 499 |
+| 9 | RECEIVED — open | Nov 4, 2025 | 345 |
+| 10 | REFERRED — open | Dec 30, 2025 | 289 |
+| 11 | RESPONDED — open | Jan 16, 2026 | 272 |
+| 12 | DELIVERED — silence | May 19, 2026 | 149 |
+| 13 | RESPONDED — open | Aug 31, 2026 | 45 |
+| 14 | RESPONDED — questions open | Sep 1, 2026 | 44 |
+| 15 | RESPONDED — open | Sep 2, 2026 | 43 |
+| 16 | DELIVERED — silence | Sep 2, 2026 | 43 |
+| 17 | DELIVERED — silence | Sep 2, 2026 | 43 |
+| 18 | RESPONDED — members silent | Sep 3, 2026 | 42 |
+| 19 | DELIVERED — silence | Sep 3, 2026 | 42 |
+| 20 | DELIVERED — silence | Sep 5, 2026 | 40 |
+| 21 | RESPONDED — records pending | Sep 10, 2026 | 35 |
+| 22 | DELIVERED — silence | Sep 5, 2026 | 40 |
+| 23 | DELIVERED — silence | Sep 10, 2026 | 35 |
+| 25 | RESPONDED — queued for Dec 8 | Sep 25, 2026 | 20 |
+| 26 | DELIVERED — silence | Sep 24, 2026 | 21 |
+| 27 | DELIVERED — silence | Apr 6, 2026 | 192 |
+| 28 | DELIVERED — silence | Oct 15, 2026 | 0 |
+| 29 | DELIVERED — silence | Oct 15, 2026 | 0 |
+| 30 | DELIVERED — silence | Oct 15, 2026 | 0 |
+
+The fifteen silences, by age band: **three over a year** (630, 512, 500 days — the
+Jan 23, 2025 written refusal, with the employer; the May 21 license, with the employer's
+management and the Local jointly; the Jun 2 binder, with the Local), two at 91–365 (192
+days — NEIEP's payroll office, on the Apr 6 questions; 149 days — outside counsel), ten
+at 0–90. *Entry 20's silence may be a misaddress (open item 16).* The record does not just count its silences; it ages them, and the ages advance
+on their own.
 
 ## October 15, 2026 — the NEIEP entries, the front page, this file
 

@@ -1,4 +1,43 @@
-# The floor question — the Annuity denial and appeal
+# The 2011 line: a retirement-plan denial, and an appeal to change the rule
+
+*(the floor question)*
+
+## The 2011 line, in plain words (added December 5, 2026)
+
+The Elevator Constructors Annuity and 401(k) Retirement Plan (Plan No. 770430-01) splits
+employer annuity money by the date it was paid in. Money received **on or after January
+1, 2011** is the "New Annuity Account." Under the Plan Document (as amended through
+January 1, 2025), it can be paid out only after age 55 to a participant drawing a pension
+from the National Elevator Industry Pension Fund or Social Security retirement benefits
+(Section 6.3(b)(3)(C)), or on a Social Security disability award (Section 2.14), and it
+can't be used for a hardship withdrawal (Section 7.1). Those sections are quoted, in relevant
+part, in the Plan's own letter at [THREAD.md](THREAD.md), section 8a.
+
+**Who that reaches:** everyone who came into the trade in the last fifteen years. If they
+leave, whether they were hurt, burned out, pushed out, or stopped a job that wasn't safe,
+their annuity stays out of reach for as long as it takes them to turn 55.
+
+**What the appeal asks the Trustees,** at their meeting on **December 8, 2026**:
+reverse the denial; or amend the Plan to allow a New Annuity distribution after an
+extended separation (for example, twelve consecutive months with no contributions) for
+participants who have left the industry; and say in writing whether any prior
+pre-retirement exception was ever made. The full appeal is [THREAD.md](THREAD.md),
+section 2. The Trustees' decision, either way, is entered the day it arrives, in their own
+words.
+
+If you came into the trade after 2011 and have left it, or might, the second request is
+the part written for you.
+
+**Where Kevin stands, December 5, 2026, in his own words (his statement alone, not a document):** he
+has already gotten through the stretch where he needed this money to survive. The appeal
+stands for the people behind him on the locked side of the line.
+
+*Not in this record:* the pre-2011 ("Old Annuity") payout rule. The appeal states that
+pre-2011 money is payable after a six-month separation from service; the Plan's letter
+doesn't address that, and this folder holds no Plan Document or Summary Plan Description
+text confirming it. It is entered at the giver's discount until one does.
+
+---
 
 **Entered September 25, 2026, on the giver's mark.** This folder holds a
 different question than the rest of the repository. The main record asks what
@@ -18,8 +57,8 @@ folder is evidence on it.
   Plan's own forms offer a separated participant under 55.
 - Sep 24 — rejected in writing: "No funds available for the requested
   distribution" (Empower Work Item ID 36804743). The ~$142,000 balance is all
-  post-2011 "New" Annuity, which the Plan pays only at retirement, on an SSDI
-  award, or at death; the hardship provision reaches only the 401(k) account,
+  post-2011 "New" Annuity, which the Plan pays only at retirement or on an SSDI
+  award; the hardship provision reaches only the 401(k) account,
   which is empty. No Plan provisions were cited.
 - Sep 24 — the Benefits Office sent the appeal procedures in writing and named
   the channel; the appeal to the Trustees was filed on it the same morning:
