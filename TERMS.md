@@ -9,16 +9,16 @@ is what each one means, in one line. [LENS.md](LENS.md) has the full method.*
 | **Giver** | Kevin Mears, the person who sent each item. The record calls him that because the question is offered forward with nothing owed back; his wage and delay claims were waived in writing on May 21, 2025. The annuity appeal asks the Plan's Trustees for a decision, and it is kept in its own folder for that reason. |
 | **Entry** | One dated thing that left Kevin's hands and went to a seat: a letter, a refusal, a request. |
 | **The ledger** | The numbered table of entries in [RECORD.md](RECORD.md), section 2, with what each seat did. |
-| **The five states** | Where an entry stands: **Delivered** (sent; nothing back), **Received** (acknowledged by an act, not words), **Responded** (an answer in writing, but not a decision), **Referred** (passed to another named office), **Disposed** (closed in writing, by the seat that holds it, with authority). |
+| **The five states** | Where an entry stands: **Delivered** (sent; nothing back), **Received** (acknowledged by an act, not words), **Responded** (an answer, almost always in writing, that doesn't decide the question), **Referred** (passed to another named office), **Disposed** (closed in writing, by the seat that holds it, with authority). |
 | **Response is not disposition** | Being told "that's not our jurisdiction" or "follow this procedure" is a response. It only closes the question if it names whose it is. |
 | **Closure** | One written sentence from the office that holds the question. A yes or a no; a no is a whole answer. |
 | **Silence** | Not a status of its own: just the dated absence of an answer, counted in days. It says nothing about why. |
 | **Age** | Days since the question was asked, or since its seat last moved. |
 | **Discount** | How much weight a line can carry. A document in hand counts fully; Kevin's own statement counts for less and says so where it appears. |
 | **In hand** | The original document is held and can be produced. |
-| **Falsifier** | What would prove a line wrong. Every claim here names one. |
+| **Falsifier** | What would prove a line wrong. The record aims to state one for every line. |
 | **Restatement** | A new version of the whole record, issued when anything changes. The version number advances. |
-| **Supersession in place** | A correction replaces the wrong line where it stood. The old wording is kept in [CHANGES.md](CHANGES.md), struck through or quoted, never erased. |
+| **Supersession in place** | A correction replaces the wrong line where it stood. The old wording is kept, struck through in place or quoted in [CHANGES.md](CHANGES.md), never erased. |
 | **Kevin's mark** | A decision Kevin made himself, with its date (to publish, redact, correct, or leave something as it is). |
 | **The floor** | The minimum a worker needs to stand on. In [annuity/](annuity/), the question of whether the retirement plan opens before age 55 for someone the trade is finished with. In [LENS.md](LENS.md), the floor is four records: holder, authority and record, written disposition, and pre-hazard notice of route. |
 | **The 2011 line** | In the Elevator Constructors Annuity and 401(k) Retirement Plan, employer annuity money received on or after January 1, 2011 is the "New Annuity Account," payable only at 55 with a pension or Social Security retirement, or on a Social Security disability award. See [annuity/](annuity/). |

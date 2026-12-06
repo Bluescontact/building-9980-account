@@ -29,7 +29,7 @@ keep a copy.
   enforce there; DOE does (OSHA Field Operations Manual, Chapter 17). The rule is
   **10 CFR Part 851**. It covers subcontractors' workers too. Under 10 CFR 851.20(b)(8)
   you may decline a task you reasonably believe poses an imminent risk of death or
-  serious harm, and under 10 CFR 851.20(b)(9) you may stop work when you find workers
+  serious harm, when there isn't time to fix it through the normal hazard-reporting route, and under 10 CFR 851.20(b)(9) you may stop work when you find workers
   exposed to imminently dangerous conditions or other serious hazards. Your employer must
   post the DOE worker protection poster where you can see it (10 CFR 851.20(a)(10)).
 
@@ -74,17 +74,18 @@ find its equivalents before you need them.
 ## 4. The route above your employer, and its deadlines
 
 If your employer and your Local don't answer, these are the offices that can. **The
-deadlines start from the retaliation, not from when you find this page.** The route protects the
+deadlines run from the retaliation (for 10 CFR 708, from when you knew or should have
+known of it), not from when you find this page.** The route protects the
 people who know it in time. This table is here so you do.
 
 | Route | Where it applies | Deadline | Source |
 |---|---|---|---|
-| DOE Employee Concerns Program | DOE sites; you can go to it above your employer | Ask early; there is a program at each DOE field office | DOE O 442.1B |
+| DOE Employee Concerns Program | DOE sites; you can go to it above your employer | Ask early. DOE publishes its ECP contacts by field office; use the current list's address for your site (this record found one concern sent to the wrong office's address, [RECORD.md](RECORD.md) open item 16) | DOE O 442.1B |
 | DOE Contractor Employee Protection Program | DOE contractor and subcontractor workers who face retaliation for raising safety concerns | **90 days** (paused while an internal grievance is pending) | 10 CFR 708.2, 708.15 |
 | OSHA Section 11(c) | Most private jobsites | **30 days**; no private right to sue | 29 U.S.C. § 660(c); 29 CFR 1977.12 |
 | Federal contractor whistleblower protection | Contractor and subcontractor workers on federal contracts; complaint to the agency's Inspector General | **3 years** from the retaliation | 41 U.S.C. § 4712(b)(4) |
 | Energy Reorganization Act | DOE contractors only where covered by Price-Anderson indemnification | **180 days** | 42 U.S.C. § 5851(a)(2)(D), (b)(1) |
-| DOE Inspector General Hotline | Fraud, waste, abuse, and safety allegations on DOE work; no one may stop you from contacting it | none stated | DOE O 221.1B |
+| DOE Inspector General Hotline | Fraud, waste, abuse, and safety allegations on DOE work. The order says no one may restrict an employee's communication with the OIG, but its contractor clause flows down only to subcontracts over $5.5 million or 120 days, so on a smaller subcontract it may not reach you | none stated | DOE O 221.1B ([REFERENCE.md](REFERENCE.md)) |
 
 What happened when I used these routes, including the Inspector General's closure that
 stated no date, basis, or referral, is in [QUESTIONS.md](QUESTIONS.md) and
@@ -130,7 +131,7 @@ If no one ever answers, you'll still have a dated record that the question was a
 ---
 
 *Sources in this repository:* [gifts/next-worker.md](gifts/next-worker.md) (the route map,
-first published August 29, 2026) · [REFERENCE.md](REFERENCE.md) (regulations and contract
+first published on Substack, August 29, 2026) · [REFERENCE.md](REFERENCE.md) (regulations and contract
 clauses, checked against the text) ·
 [gifts/decon-procedure.md](gifts/decon-procedure.md) and
 [gifts/documents/](gifts/documents/) (the procedure and the template). 10 CFR 851.20(b)(8)

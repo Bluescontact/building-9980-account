@@ -31,7 +31,7 @@ Every row cites a RECORD ledger entry, where the message ids and sources are.
 | Person, seat | Asked | What came back | Silence since | Days | Entry |
 |---|---|---|---|---|---|
 | Joshua Ferdinandus, Operations Manager | Jan 16 and 20, 2025: training, PPE, and approval for the wet cleanup method | Jan 20, 2025: "We understand the additional safety training needed to preform this work, but we need to establish who will be responsible for these additional cost and delays." | — | — | timeline |
-| | Jan 23, 2025: the written refusal | Nothing in writing (delivery to Kone not confirmed in writing; his error if it didn't arrive) | Jan 23, 2025 | 681 | 2 |
+| | Jan 23, 2025: the written refusal | Nothing in writing (delivery to Kone not confirmed in writing; entry 2) | Jan 23, 2025 | 681 | 2 |
 | | Oct 15, 2026: "was the refusal answered in writing, and by whom?" | Nothing | Oct 15, 2026 | 51 | 30 |
 | Kone management (not identified; [SEATS.md](SEATS.md) gap), with Local 131 | May 21, 2025: the template license and waiver | Nothing | May 21, 2025 | 563 | 5 |
 | Brad Smith, General Manager (AZ/NM/El Paso) | Feb 25, 2025: the written stop-work over custody of the permit space (sent to his supervisor) | Feb 28, 2025, in writing: "Whose permit are we on," assigned to Jacob Osterman. No answer to it since | — | — | 3 |
@@ -46,7 +46,7 @@ Every row cites a RECORD ledger entry, where the message ids and sources are.
 | Marvin L. Regensberg, Business Representative | Jan 15–17, 2025: the contamination, with a written remediation plan | Jan 16: "Leave the mouse droppings untouched. I would wear a mask." Jan 17: "You could simply ask for extra PPE." | — | — | timeline |
 | | Jan 22, 2025: help putting the refusal in writing | "Don't write anything down. That is my advice." | — | — | 1 |
 | | Jun 2, 2025: the printed binder, handed to him in person | Nothing about the binder (Jun 3: the Local "cannot find your withdraw letter") | Jun 2, 2025 | 551 | 4, 6 |
-| | Aug 29 – Sep 3, 2026: the published account and the forwarded OIG exchange | No answer to the question. Six replies, Sep 2–3, in his own words, including "deleting any email I get from you" and "Keep running your mouth and I will keep insulting you." | — | — | 15, 18 |
+| | Aug 29 – Sep 3, 2026: the published account and the forwarded OIG exchange | No answer to the question. Six replies, Sep 2–3, in his own words (the unsigned replies from the Local's address are his on Kevin's statement of Sep 28, 2026, which RECORD's Sep 2 row enters as such), including "deleting any email I get from you" and "Keep running your mouth and I will keep insulting you." | — | — | 15, 18 |
 
 On September 2, 2026, Kevin committed in writing to send nothing further to the Local's
 address. His September 3 notice to the members went there anyway, and the record says so
@@ -94,8 +94,8 @@ McGettigan (IUEC); Richard Sargent (IUEC Local 12); Patrick Strafer (IUEC Local 
 | Sarah Nelson, performing the duties of the Inspector General (through the OIG Hotline) | Aug 31, 2026: the date and basis of the 25-0737-C closure, and whether the safety allegation was referred | Sep 1, 2026: "Your complaint 25-0737-C has been closed. No other information can be provided by our office." None of the three answered | Sep 1, 2026 | 95 | 8, 14 |
 | | Oct 15, 2026: the message to every office | Nothing | Oct 15, 2026 | 51 | 30 |
 | Arrabella Sanchez, NNSA Sandia Field Office ECP contact | Aug 29, 2026: the published account | Nothing | Aug 29, 2026 | 98 | 13 |
-| | Oct 15, 2026: Sandia's own ECP address copied for the first time (the Sep 5 concern may have gone to the wrong field office; if so, that's his error) | Nothing | Oct 15, 2026 | 51 | 20, 30 |
-| Yissel Castanon, Director, DOE Employee Concerns Program | Sep 5, 2026: the concern for determination (copied) | Nothing | Sep 5, 2026 | 91 | 20 |
+| | Oct 15, 2026: Sandia's own ECP mailbox written to for the first time, in To (the Sep 5 concern may have gone to the wrong field office's address; if so, the misaddress is his, RECORD open item 16) | Nothing | Oct 15, 2026 | 51 | 20, 30 |
+| Yissel Castanon, Director, DOE Employee Concerns Program (per DOE's Nov 2024 list; whether she holds the seat now isn't confirmed) | Sep 5, 2026: the concern for determination, copied to the DOE HQ ECP address | Nothing | Sep 5, 2026 | 91 | 20 |
 | | Oct 15, 2026: the message to every office | Nothing | Oct 15, 2026 | 51 | 30 |
 | Paula Vigil, Government Information Specialist, NNSA FOIA | Sep 5, 2026: Building 9980 records | Sep 10: acknowledged, FOIA 26-00666-PV | — | — | 21 |
 | | Oct 21, 2026: an estimated completion date under 5 U.S.C. § 552(a)(7)(B) | Same day: number 1,273 of 1,411 pending, no date; then an update promised after a meeting with the field office "at the end of next week" | Oct 21, 2026 (the promised update) | 45 | 31 |
