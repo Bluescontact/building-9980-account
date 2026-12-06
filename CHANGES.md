@@ -7,6 +7,75 @@ moved here, unedited, so the front page can open on the questions
 file was rewritten; each block below is the text as it stood in Version 3.1, under a
 heading that says where it came from. Newest change first.*
 
+## December 5, 2026 — Version 3.4: the text messages
+
+*Why.* Kevin asked that his text messages be checked against the record, starting with
+whether the January 23, 2025 refusal ever reached Kone. They were read on December 5, 2026 in
+Google Messages for web, thread by thread, for every person the record names who is saved in
+his phone: Ferdinandus (one-to-one and four groups), the Business Representative (one-to-one
+and ten groups), the general contractor's onsite manager, the apprentice, a Local 131 member,
+a Kone mechanic, the union hall's line, and the B&D/Botone site group. Osterman, Smith, the
+Regional Director, and NEIEP have no saved contact. Each line entered is the message's own
+label, sender and minute, converted from the computer's Pacific time to Mountain. Phone
+numbers, addresses, passcodes, and personal matters were left out; people the record doesn't
+name stay role-only.
+
+- **What was looked for:** a text showing the January 23, 2025 refusal reached Kone. None from
+  Ferdinandus, and nothing in his threads from January 17 to 27. What was found instead is
+  Kevin's own text to a Kone mechanic the next day: "So .. yesterday i posted a refusal to work,
+  disabled the elevator, and walked." It is entered as his account that the refusal was posted
+  on site, at the giver's discount; entry 2's caveat now says so, and still says Kone's receipt
+  is not confirmed in writing. Also found: eleven photos Kevin texted Ferdinandus on January
+  16, 2025, delivered and read (five of the contamination, six of the printed Hoistway
+  Biohazard Remediation Safety Plan, so the plan itself reached Kone that morning), the week before Kone wrote that the matter had been raised
+  with its Safety Manager "last week when first discovered."
+- **Entry 1 corrected by addition.** The Business Representative's text of January 22,
+  2025, 3:28 PM MST, offered a grievance for lost wages and said "You did the right thing,"
+  and that the lost time "would have to be negotiated for in the next contract." The record
+  had held only his 5:10 PM email that evening ("Don't write anything down"). This line cuts
+  against the finding as worded, and it is entered for that reason (rule 4). QUESTIONS and
+  WHO-WAS-ASKED carry both.
+- **Entry 3 corrected by addition.** Kone's first written word on the stop-work was
+  Ferdinandus's text of February 25, 2025, 8:46 AM MST: "Please do not send anything." The
+  record had held only Smith's reply of February 28.
+- **Two documents of the giver's own entered:** "A Path Forward" (February 25, 2025, 8:38 AM
+  MST, the second of the two documents that morning) and "Solar tower Update -2-27-25"
+  (February 27, 6:57 PM MST), which walks back the tone of the first two. Neither was in the
+  repo.
+- **Entry 34 added:** the January 7, 2026 gift by text to the Business Representative (two
+  guides), declined in writing within eight minutes ("All this is going in the trash"). A no
+  is a whole answer, so it carries no age. Balance recounted by script: thirty-four entries,
+  thirteen responded. The December 5 (Version 3.3) balance it replaces:
+
+> **Balance, December 5, 2026.** Thirty-three entries. Twelve responded in writing
+> (entries 1, 3, 6, 11, 13, 14, 15, 18, 21, 25, 31, 33), one received by act (9), one
+> referred (10), sixteen delivered into silence (2, 4, 5, 12, 16, 17, 19, 20, 22, 23, 26,
+> 27, 28, 29, 30, 32), one misaddressed (7), and **two disposed** (8, 24). *Recounted by
+> script Dec 5, 2026 on entering 30–33. The Oct 15 balance follows unedited.*
+
+- **Timeline rows added, each from the texts:** Dec 17, 2024 (the safety team and the AHA);
+  Jan 14–15, 2025 (Kone told in writing that the site treated the hoistway as permit-required;
+  bears on "Whose permit are we on"); Jan 22–23, 2025 (the Business Representative's texts,
+  including "No one agreed with your email address" the morning of the refusal); Jan 30 and
+  Feb 3, 2025 (the sewer-line stoppage and the air testing, in Kevin's and the general
+  contractor's words); Feb 22 and Mar 3, 2025 (the stop-work stated to the general contractor:
+  "I won't be entering the hoistway until i have a permit to do so"); Apr 15, 2025 (Article
+  XXVIII Paragraph 5(a)(2), sent to the seat); Apr 28, 2025 (the Business Representative and
+  the Regional Director); May 2, 2025 (the general contractor writes "your confined elevator
+  shaft"); May 14, 2025 (Kevin's written notice of withdrawal to the seat); Dec 29, 2025 (the
+  apprentice: no back pay); Sep 2, 2026 (the Business Representative's text: "Your information
+  was forwarded to the IUEC a month after you gave it to me. Everything was addressed by KONE
+  and Sandia").
+- **COST.md:** the apprentice's own words on back pay, and the March 28, 2025 overtime held
+  while the parties decided who would pay for it.
+- **README.md:** Version 3.4; a "Where it stands" line on the search.
+- **Not entered, deliberately:** the personal reason Kevin gave a Local 131 member for
+  withdrawing (May 14, 2025); it answers no open question in the record.
+- **For Kevin, not changed:** the headline "Everything reported was acted on. Nothing asked
+  was answered." and WHO-WAS-ASKED's "None has written who holds the duty." The January 22
+  text says lost time "would have to be negotiated for in the next contract." Whether that is
+  an answer to the question is his to rule.
+
 ## December 5, 2026 — Version 3.3: three doors, one record
 
 *Why.* By December 2026 most readers arrived from LinkedIn posts that linked straight to

@@ -1,6 +1,6 @@
 # Building 9980: one question, and where it has waited
 
-**Kevin Mears · former elevator mechanic, IUEC Local 131 · Version 3.3 · restated
+**Kevin Mears · former elevator mechanic, IUEC Local 131 · Version 3.4 · restated
 December 5, 2026**
 
 > **An employer and a union both hold a responsibility for training and safety. When a
@@ -89,6 +89,13 @@ answered in writing, as of December 5, 2026.
   reverse the denial or amend the rule that locks post-2011 annuity money until age 55 for
   people who have left the industry. Their decision, either way, is entered the day it
   arrives. See [annuity/](annuity/).
+- **My text messages were searched on December 5, 2026**, against every person named here.
+  What they hold is now in the record: the Local's offer, by text on January 22, 2025, to file
+  a grievance for lost wages; Kone's "Please do not send anything" the morning of the
+  stop-work; the general contractor's own words on the air testing and the confined shaft; and
+  the Business Representative's replies of January 7 and September 2, 2026. No text from Kone
+  acknowledges the January 23, 2025 refusal. My own text to a Kone mechanic the next day says
+  I posted it on site (my word alone).
 - **Where I am.** In my own words, December 5, 2026: I've already survived the stretch
   where I needed that money to get through. The appeal stands for the people behind me on
   the locked side of the 2011 line. (This rests on my word alone; see rule 3 below.)

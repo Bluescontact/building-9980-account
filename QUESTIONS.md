@@ -20,7 +20,7 @@ the wait while it is handled?**
 |---|---|---|---|
 | Local 131 | Jan 15–17, 2025 | "Leave the mouse droppings untouched. I would wear a mask." Then: "You could simply ask for extra PPE." | 687 |
 | Kone, the employer | Jan 16 and 20, 2025 | "We understand the additional safety training needed to preform this work, but we need to establish who will be responsible for these additional cost and delays." No training followed. | 684 |
-| Local 131 | Jan 22, 2025 | "Don't write anything down. That is my advice." | 682 |
+| Local 131 | Jan 22, 2025 | By text in the afternoon: "I can file a grievance for lost wages for you. … That would have to be negotiated for in the next contract. You did the right thing." By email that evening: "Don't write anything down. That is my advice." | 682 |
 | The Business Agents of 74 Locals, with a draft procedure | Sep 5, 2026 | Two automatic replies. No office answered. | 91 |
 | NEIEP, the industry's training program, for its Board of Trustees | Apr 6 and Oct 15, 2026 | A phone call about the uncashed payment. No written answer. | 243 / 51 |
 | Every office at once, on one thread | Oct 15, 2026 | None. | 51 |
@@ -111,7 +111,7 @@ got back.
 - **IUEC outside counsel, May 19, 2026.** The closure note is in his essay, but the sent
   copy has not been found (RECORD open item 1).
 - **The written refusal, Jan 23, 2025.** He cannot show in writing that it reached Kone
-  (entry 2).
+  (entry 2). His own text to a Kone mechanic the next day says he posted it on site.
 - **NEIEP, Oct 15, 2026.** The record he sent at midday said five questions were going to
   the Board of Trustees, but they weren't in it, and two of its rows were out of date. He
   sent the questions and the corrections that afternoon (entry 29).

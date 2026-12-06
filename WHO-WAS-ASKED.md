@@ -14,9 +14,9 @@ It says nothing about why. A yes or a no from any of them closes their row.**
 
 **Count, December 5, 2026:** 25 named people across letters, filings, and public
 comments, not counting the ten Plan Trustees as a group. Seven seats have written back in
-some form. Kone's operations manager asked who would pay, and its general manager asked
-whose permit the shaft was on. The Local's Business
-Representative advised not to write it down. The other four answered with a procedure,
+some form. Kone's operations manager asked who would pay and, on the stop-work, wrote "Please do not send
+anything"; its general manager asked whose permit the shaft was on. The Local's Business
+Representative offered a grievance for lost wages by text, then advised not to write it down. The other four answered with a procedure,
 a date, a closure, or a place in a queue: the Benefits Office, its Accounting Manager, the
 OIG Hotline, and NNSA FOIA. **None has written who holds the duty.**
 
@@ -31,7 +31,8 @@ Every row cites a RECORD ledger entry, where the message ids and sources are.
 | Person, seat | Asked | What came back | Silence since | Days | Entry |
 |---|---|---|---|---|---|
 | Joshua Ferdinandus, Operations Manager | Jan 16 and 20, 2025: training, PPE, and approval for the wet cleanup method | Jan 20, 2025: "We understand the additional safety training needed to preform this work, but we need to establish who will be responsible for these additional cost and delays." | — | — | timeline |
-| | Jan 23, 2025: the written refusal | Nothing in writing (delivery to Kone not confirmed in writing; entry 2) | Jan 23, 2025 | 681 | 2 |
+| | Jan 23, 2025: the written refusal | Nothing in writing (delivery to Kone not confirmed in writing; no text to him that day either; entry 2) | Jan 23, 2025 | 681 | 2 |
+| | Feb 25, 2025: the stop-work email and "A Path Forward" | By text, the same minute Kevin said they were sent: "Please do not send anything." | — | — | 3 |
 | | Oct 15, 2026: "was the refusal answered in writing, and by whom?" | Nothing | Oct 15, 2026 | 51 | 30 |
 | Kone management (not identified; [SEATS.md](SEATS.md) gap), with Local 131 | May 21, 2025: the template license and waiver | Nothing | May 21, 2025 | 563 | 5 |
 | Brad Smith, General Manager (AZ/NM/El Paso) | Feb 25, 2025: the written stop-work over custody of the permit space (sent to his supervisor) | Feb 28, 2025, in writing: "Whose permit are we on," assigned to Jacob Osterman. No answer to it since | — | — | 3 |
@@ -44,9 +45,12 @@ Every row cites a RECORD ledger entry, where the message ids and sources are.
 | Person, seat | Asked | What came back | Silence since | Days | Entry |
 |---|---|---|---|---|---|
 | Marvin L. Regensberg, Business Representative | Jan 15–17, 2025: the contamination, with a written remediation plan | Jan 16: "Leave the mouse droppings untouched. I would wear a mask." Jan 17: "You could simply ask for extra PPE." | — | — | timeline |
-| | Jan 22, 2025: help putting the refusal in writing | "Don't write anything down. That is my advice." | — | — | 1 |
+| | Jan 22, 2025: help putting the refusal in writing | By text, 3:28 PM: "I can file a grievance for lost wages for you. … That would have to be negotiated for in the next contract. You did the right thing." By email, 5:10 PM: "Don't write anything down. That is my advice." | — | — | 1 |
+| | Jan 23, 2025, the morning of the refusal | By text: "I talked to several members. No one agreed with your email address that I talked to." | — | — | timeline |
+| | Jan 7, 2026: two guides for Business Agents and members, by text | "You can't do anything from outside the Union." "You're a moron. Good luck with your endeavors. You are not a member. All this is going in the trash. Don't bother me." Then: "I am blocking your number." A no, in writing | — | — | 34 |
 | | Jun 2, 2025: the printed binder, handed to him in person | Nothing about the binder (Jun 3: the Local "cannot find your withdraw letter") | Jun 2, 2025 | 551 | 4, 6 |
 | | Aug 29 – Sep 3, 2026: the published account and the forwarded OIG exchange | No answer to the question. Six replies, Sep 2–3, in his own words (the unsigned replies from the Local's address are his on Kevin's statement of Sep 28, 2026, which RECORD's Sep 2 row enters as such), including "deleting any email I get from you" and "Keep running your mouth and I will keep insulting you." | — | — | 15, 18 |
+| | Sep 2, 2026, by text, after the morning's emails | "Your information was forwarded to the IUEC a month after you gave it to me. Everything was addressed by KONE and Sandia. What ever you are doing, leave me out of it." | — | — | timeline |
 
 On September 2, 2026, Kevin committed in writing to send nothing further to the Local's
 address. His September 3 notice to the members went there anyway, and the record says so
